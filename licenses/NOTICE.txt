@@ -1,8 +1,8 @@
-이 프로그램의 자체 코드는 MIT 라이선스를 따릅니다(한 단계 위 폴더의 LICENSE.txt 참고).
+이 프로그램의 자체 소스 코드, 사전, 설명서는 MIT 라이선스를 따릅니다(한 단계 위 폴더의 LICENSE.txt 참고).
 아래에 적힌 구성 요소는 각 저작자의 것이며, 저마다의 라이선스가 그대로 적용됩니다.
 DirectML.dll에는 Microsoft의 자체 사용 조건이 적용됩니다(directml.txt 참고).
 
-This program's own code is under the MIT licence (see LICENSE.txt in the folder above).
+This program's own source code, dictionaries and manuals are under the MIT licence (see LICENSE.txt in the folder above).
 The parts listed below belong to their authors and keep their own licences.
 DirectML.dll is under Microsoft's own terms (see directml.txt).
 

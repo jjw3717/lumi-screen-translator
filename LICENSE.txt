@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-----------------------------------------------------------------------
-
-This licence covers the program's own source code, dictionaries and manuals.
-The bundled third-party parts (programs, libraries, language models) keep
-their own licences, which are listed in licenses\NOTICE.txt.
-
-이 라이선스는 루미의 소스 코드, 사전, 설명서에 적용됩니다.
-함께 들어 있는 다른 곳의 프로그램, 라이브러리, 언어 모델은 각자의 라이선스를
-따르며, 목록은 licenses\NOTICE.txt에 있습니다.
