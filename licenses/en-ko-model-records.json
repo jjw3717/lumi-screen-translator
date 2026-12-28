@@ -1,0 +1,74 @@
+[
+  {
+    "name": "trgvocab.enko.spm",
+    "schema": 1753211482971,
+    "toLang": "ko",
+    "version": "2.1",
+    "fileType": "trgvocab",
+    "fromLang": "en",
+    "attachment": {
+      "hash": "2ece21b28dd7022d36127d17423a74dabf544787dfc1cf614f7b565f93a4a1d3",
+      "size": 815353,
+      "filename": "trgvocab.enko.spm",
+      "location": "main-workspace/translations-models/bef3bc40-bc91-4739-981d-c82a9d22fd31.spm",
+      "mimetype": "text/plain"
+    },
+    "filter_expression": "env.appinfo.OS == 'Android' ",
+    "id": "33260652-9a66-4129-9a51-7ad408cddc36",
+    "last_modified": 1753213325692
+  },
+  {
+    "name": "lex.50.50.enko.s2t.bin",
+    "schema": 1753211491920,
+    "toLang": "ko",
+    "version": "2.1",
+    "fileType": "lex",
+    "fromLang": "en",
+    "attachment": {
+      "hash": "96efba97d4bb93ab362e5569bea0f115184d2f68d63b67305ee663c18e32fbeb",
+      "size": 6449612,
+      "filename": "lex.50.50.enko.s2t.bin",
+      "location": "main-workspace/translations-models/85738400-bea4-4284-ba4c-e47e465f5331.bin",
+      "mimetype": "application/octet-stream"
+    },
+    "filter_expression": "env.appinfo.OS == 'Android' ",
+    "id": "2ebbdb35-6fb7-48db-9d21-6897f1c5d5e5",
+    "last_modified": 1753213325676
+  },
+  {
+    "name": "srcvocab.enko.spm",
+    "schema": 1753211499145,
+    "toLang": "ko",
+    "version": "2.1",
+    "fileType": "srcvocab",
+    "fromLang": "en",
+    "attachment": {
+      "hash": "8d4e3141868efd410eb86c2b60d41aa6bc6b46e4c4b2c0b85e3792493c69d802",
+      "size": 791280,
+      "filename": "srcvocab.enko.spm",
+      "location": "main-workspace/translations-models/3d9dfbda-cd4f-445e-a69b-19e21e071385.spm",
+      "mimetype": "text/plain"
+    },
+    "filter_expression": "env.appinfo.OS == 'Android' ",
+    "id": "646071ce-a130-43d1-a623-7212a16c8697",
+    "last_modified": 1753213325670
+  },
+  {
+    "name": "model.enko.intgemm.alphas.bin",
+    "schema": 1753211467034,
+    "toLang": "ko",
+    "version": "2.1",
+    "fileType": "model",
+    "fromLang": "en",
+    "attachment": {
+      "hash": "ffe5ef2ce3f2e944055e35310bab186f6a70d533a0ee4394adf716a0e383afbb",
+      "size": 43849787,
+      "filename": "model.enko.intgemm.alphas.bin",
+      "location": "main-workspace/translations-models/29e88605-8576-4a8e-be94-a5ebb4a738f7.bin",
+      "mimetype": "application/octet-stream"
+    },
+    "filter_expression": "env.appinfo.OS == 'Android' ",
+    "id": "d399133d-a4b4-4247-a259-2a9df4bcdbe3",
+    "last_modified": 1753213325582
+  }
+]

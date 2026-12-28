@@ -1,0 +1,170 @@
+이 프로그램의 자체 코드는 MIT 라이선스를 따릅니다(한 단계 위 폴더의 LICENSE.txt 참고).
+아래에 적힌 구성 요소는 각 저작자의 것이며, 저마다의 라이선스가 그대로 적용됩니다.
+DirectML.dll에는 Microsoft의 자체 사용 조건이 적용됩니다(directml.txt 참고).
+
+This program's own code is under the MIT licence (see LICENSE.txt in the folder above).
+The parts listed below belong to their authors and keep their own licences.
+DirectML.dll is under Microsoft's own terms (see directml.txt).
+
+This software is based in part on the work of the Independent JPEG Group.
+This product includes software developed by the University of California, Berkeley.
+
+"Files" names the files of this package that an entry covers.
+"Included in" means that the part is compiled into a file listed under another entry.
+
+
+Tesseract .NET wrapper, version 5.2.0
+Copyright 2012–2020 Charles Weld
+https://github.com/charlesw/tesseract
+Licensed under Apache License 2.0. See apache-2.0.txt.
+Files: Tesseract.dll
+
+InteropDotNet, as included in the Tesseract .NET wrapper 5.2.0
+Copyright (c) 2014 Andrey Akinshin
+https://github.com/AndreyAkinshin/InteropDotNet
+Licensed under MIT License. See interopdotnet.txt.
+Included in: Tesseract.dll
+
+Tesseract OCR engine, version 5.0.0, as shipped with the Tesseract .NET wrapper 5.2.0
+Copyright Tesseract authors and contributors, listed in
+https://github.com/tesseract-ocr/tesseract/blob/5.0.0/AUTHORS
+https://github.com/tesseract-ocr/tesseract/tree/5.0.0
+Licensed under Apache License 2.0. See apache-2.0.txt.
+Files: x64\tesseract50.dll
+
+Tesseract tessdata_fast, English model from tag 4.1.0 (unmodified)
+Copyright tessdata_fast contributors
+https://github.com/tesseract-ocr/tessdata_fast
+Licensed under Apache License 2.0. See apache-2.0.txt.
+Files: tessdata\eng.traineddata
+
+Tesseract tessdata_best, English model (unmodified; 15,400,601 bytes, git blob 176dc3220de7db34d3b3aecbfa42043a6038348b)
+Copyright tessdata_best contributors
+https://github.com/tesseract-ocr/tessdata_best
+Licensed under Apache License 2.0. See apache-2.0.txt.
+Files: tessdata\best\eng.traineddata
+
+Leptonica, version 1.82.0
+Copyright (C) 2001-2020 Leptonica. All rights reserved.
+https://github.com/DanBloomberg/leptonica
+See leptonica.txt for the copyright and license.
+Files: x64\leptonica-1.82.0.dll
+
+libjpeg-turbo, version 2.1.4
+Copyright (C) 1991-2020, Thomas G. Lane, Guido Vollbeding
+Copyright (C)2009-2022 D. R. Commander
+Copyright (C)2015 Viktor Szathmáry
+https://github.com/libjpeg-turbo/libjpeg-turbo/tree/2.1.4
+Licensed under IJG License, Modified (3-clause) BSD License and zlib License. See image-libraries.txt.
+Included in: x64\leptonica-1.82.0.dll
+
+libtiff, version 4.4.0
+Copyright (c) 1988-1997 Sam Leffler
+Copyright (c) 1991-1997 Silicon Graphics, Inc.
+Copyright (c) 2022 Even Rouault
+Parts: Copyright (c) 1985, 1986 The Regents of the University of California;
+Copyright (c) 1997 Greg Ward Larson; Copyright (c) 1996 Pixar;
+Copyright (c) 2010, Andrey Kiselev; Copyright (C) 1990, 1995 Frank D. Cringle;
+Copyright (c) Joris Van Damme; Copyright (c) AWare Systems
+https://gitlab.com/libtiff/libtiff/-/tree/v4.4.0
+Licensed under the libtiff license, with separate notices for some parts. See image-libraries.txt.
+Included in: x64\leptonica-1.82.0.dll
+
+libpng, version 1.6.37
+Copyright (c) 1995-2019 The PNG Reference Library Authors
+Copyright (c) 2018-2019 Cosmin Truta
+Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson
+Copyright (c) 1996-1997 Andreas Dilger
+Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.
+https://github.com/pnggroup/libpng/tree/v1.6.37
+Licensed under PNG Reference Library License version 2. See image-libraries.txt.
+Included in: x64\leptonica-1.82.0.dll
+
+zlib, version 1.2.13
+(C) 1995-2022 Jean-loup Gailly and Mark Adler
+https://github.com/madler/zlib/tree/v1.2.13
+Licensed under zlib License. See image-libraries.txt.
+Included in: x64\leptonica-1.82.0.dll
+
+liblzma (XZ Utils), version not stated in the file
+https://tukaani.org/xz/
+Public domain. See image-libraries.txt.
+Included in: x64\leptonica-1.82.0.dll
+
+PP-OCRv4 mobile text detection model and English recognition model, with the English character list
+Model weights: copyright Baidu and/or the applicable PaddleOCR rights holders
+PaddleOCR: Copyright (c) 2016 PaddlePaddle Authors. All Rights Reserved.
+RapidOCR: Copyright (c) 2021 RapidOCR Authors. All rights reserved.
+https://github.com/PaddlePaddle/PaddleOCR
+https://github.com/RapidAI/RapidOCR
+The models were converted to ONNX format and published by RapidOCR. The two model files are
+unmodified copies of the RapidOCR files.
+Licensed under Apache License 2.0. See apache-2.0.txt.
+Files: engine\rust-ocr\ch_PP-OCRv4_det_mobile.onnx
+Files: engine\rust-ocr\en_PP-OCRv4_rec_mobile.onnx
+Files: engine\rust-ocr\en_dict.json
+
+ONNX Runtime, version 1.24.4
+Copyright (c) Microsoft Corporation
+https://github.com/microsoft/onnxruntime/tree/v1.24.4
+Licensed under MIT License. See onnxruntime.txt.
+Third-party notices of ONNX Runtime: see onnxruntime-third-party.txt.
+Files: engine\rust-ocr\onnxruntime.dll
+Files: engine\rust-ocr\onnxruntime_providers_shared.dll
+
+Microsoft DirectML, version 1.15.4
+© Microsoft Corporation. All rights reserved.
+https://www.nuget.org/packages/Microsoft.AI.DirectML/1.15.4
+Licensed under Microsoft Software License Terms. See directml.txt.
+This file is not open source and is not covered by this program's own licence.
+Files: engine\rust-ocr\DirectML.dll
+
+Rust libraries (crates), Rust 1.100.0 standard library, and LLVM and mingw-w64 runtime parts
+Copyright of the respective authors. Names, versions and copyright lines are in rust-crates.txt.
+https://crates.io
+https://github.com/rust-lang/rust
+https://github.com/llvm/llvm-project
+https://github.com/mingw-w64/mingw-w64
+Licensed under MIT, Apache License 2.0, ISC, Zlib, Unicode License V3 and other permissive licenses.
+See rust-crates.txt and apache-2.0.txt.
+The program code in lumi-ocr.exe itself is this program's own code (see LICENSE.txt in the folder above).
+Files: engine\rust-ocr\lumi-ocr.exe
+
+Bergamot Translator v0.6.0 and Firefox translation assets
+Copyright Mozilla and contributors
+Licensed under Mozilla Public License 2.0. See MPL-2.0.txt.
+The engine, the JavaScript glue and the model files are unmodified copies of Mozilla's files.
+Engine source: https://github.com/mozilla/translations/tree/eea6e5a80aa4ddd86d9cc35ce9a65b79aa3ab96d
+JavaScript glue: https://github.com/mozilla-firefox/firefox/tree/48d55cf7ec80093903e2ef7f58b61a84a22ef716/toolkit/components/translations/bergamot-translator
+WebAssembly version 3.0 and English-to-Korean model version 2.1:
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-wasm/records
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models/records?fromLang=en&toLang=ko
+Model registry and training code: https://github.com/mozilla/translations
+Files: engine\bergamot.wasm
+Files: engine\bergamot-translator.js
+Files: engine\model.enko.intgemm.alphas.bin
+Files: engine\lex.50.50.enko.s2t.bin
+Files: engine\srcvocab.enko.spm
+Files: engine\trgvocab.enko.spm
+Files: licenses\en-ko-model-records.json (Mozilla's published record of the model files)
+
+Eigen, commit fff37f4ca0397af9ed7e04f3bd6b893a1ea2b08e
+Copyright Gael Guennebaud, Benoit Jacob, Julien Pommier and others
+Source: https://github.com/abhi-agg/eigen-git-mirror/tree/fff37f4ca0397af9ed7e04f3bd6b893a1ea2b08e
+Licensed under Mozilla Public License 2.0. See MPL-2.0.txt and bergamot-third-party.txt.
+Included in: engine\bergamot.wasm
+
+Other libraries compiled into the Bergamot engine
+Marian NMT, SentencePiece, Abseil, Protocol Buffers lite, Darts-clone, esaxx, sais-lite, intgemm,
+ONNX.js matrix routines, yaml-cpp, spdlog, fmt, a bounded MPMC queue, CLI11, cnpy, Pathie, phf, mio,
+half_float, sse_mathfun, ThreadPool, xh_scanner, Emscripten 3.1.8, musl libc, LLVM libc++, libc++abi
+and compiler-rt, dlmalloc
+Copyright of the respective authors. Copyright lines and source links are in bergamot-third-party.txt.
+Licensed under MIT, BSD, Apache License 2.0, Zlib and other permissive licenses. See bergamot-third-party.txt.
+Included in: engine\bergamot.wasm
+
+Node.js v26.13.1 (Windows x64 standalone runtime)
+Copyright Node.js contributors. All rights reserved.
+https://github.com/nodejs/node/tree/v26.13.1
+See node.txt for the Node.js license and third-party notices.
+Files: engine\node.exe

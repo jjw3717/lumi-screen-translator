@@ -1,0 +1,282 @@
+# 루미 기본 용어집 (항만·해안·토목·적산)
+# 형식: 영어[탭]한글. 문장 속에 이 영어가 나오면 정해 둔 한글로 번역한다. (복수형 stones 등도 같이 잡음)
+# 이 파일은 업데이트 때 새것으로 바뀐다. 고치거나 더할 용어는 user-glossary.tsv 에 적는다 (그쪽이 이김).
+# 줄 앞에 # 이 있으면 꺼진 용어다. 일반 웹·프로그램 화면에서도 자주 쓰여 뜻이 갈리는 말은 꺼 두었다.
+# 셋째 칸(탭으로 구분)은 뜻이 갈리는 말을 언제 쓸지 정하는 조건이다. 없으면 어디서나 쓴다.
+#   +낱말 …  같은 글에 그 낱말이나 조건 없는 다른 용어가 있을 때만 쓴다
+#   -낱말 …  같은 글에 그 낱말이 있으면 쓰지 않는다
+#   둘을 이어 적을 수 있다(+kpa soil -fee invoice). - 쪽이 이긴다. 낱말 끝의 * 는 그렇게 시작하는 말 모두, _ 는 빈칸을 뜻한다
+
+# ── 방파제·외곽시설
+breakwater	방파제
+rubble mound breakwater	경사식 방파제
+vertical breakwater	직립식 방파제
+composite breakwater	혼성식 방파제
+caisson breakwater	케이슨식 방파제
+detached breakwater	이안제
+submerged breakwater	잠제
+caisson	케이슨
+crown wall	상부공
+superstructure	상부공
+parapet	파라펫
+wave wall	파라펫
+armor stone	피복석
+armour stone	피복석
+armor unit	피복재
+armour unit	피복재
+armor layer	피복층
+armour layer	피복층
+underlayer	하부 피복층
+rubble mound	사석 마운드
+foundation mound	기초 마운드
+# rubble	사석
+quarry stone	사석
+filter layer	필터층
+toe protection	근고공
+scour protection	세굴방지공
+tetrapod	테트라포드
+wave dissipating block	소파블록
+revetment	호안
+seawall	호안
+sea wall	호안
+groyne	돌제
+groin	돌제	-groin_injur* injury_to injured_his injured_her injured_their pain painful strained pulled_groin pulled_his pulled_her pulled_their pulled_a muscle hamstring thigh knee kick_to kick_in kicked kicking groin_kick surgery doctor patient player athlete groin_strain groin_tear groin_area groin_problem groin_issue groin_complaint tight_groin his_groin her_groin striker midfielder defender goalkeeper squad coach sidelined
+jetty	돌제
+# jetty	잔교
+training wall	도류제
+
+# ── 계류시설
+quay wall	안벽
+quay	안벽
+wharf	부두
+pier	잔교
+# pier	부두
+open-type wharf	잔교식 안벽
+berth	선석
+berthing	접안
+mooring	계류
+bollard	계선주
+fender	방충재	-guitar* bass amp stratocaster telecaster jazzmaster front_bumper rear_bumper car_bumper bumper_and_fender hood bicycle motorcycle front_fender rear_fender car_fender fender_bender my_car his_car her_car pickup_truck truck_fender* truck's_fender dented scratched cyclist mechanic bike
+mooring dolphin	계류 돌핀
+breasting dolphin	접안 돌핀
+# dolphin	돌핀
+# apron	에이프런
+sheet pile	강널말뚝
+steel sheet pile	강널말뚝
+steel pipe pile	강관말뚝
+pile driving	항타
+# pile	말뚝
+cast-in-place	현장타설
+cast in situ	현장타설
+cross section	단면
+# section	단면
+
+# ── 항로·항로표지
+navigation channel	항로
+approach channel	진입 항로
+turning basin	선회장
+anchorage	정박지	+vessel* harbor harbour mooring berth* anchorage_ground outer_anchorage anchorage_capacity anchorage_depth anchorage_zone
+anchorage length	정착길이
+anchorage area	정박지
+anchorage basin	정박지
+harbor basin	박지
+harbour basin	박지
+aids to navigation	항로표지
+navigation aid	항로표지
+light beacon	등표
+lighthouse beacon	등표
+lighthouse	등대	-audit* chrome devtools seo lighthouse_score lighthouse_report
+light buoy	등부표
+buoy	부표
+# beacon	표지
+# fairway	항로
+
+# ── 해양·설계 조건
+crest elevation	마루높이
+crest height	마루높이
+transmitted wave height	전달파고
+wave transmission	파랑 전달
+structure slope	구조물 경사
+convergence tolerance	수렴 허용오차
+wave height	파고
+significant wave height	유의파고
+design wave	설계파
+wave period	파주기
+wave overtopping	월파
+overtopping	월파
+storm surge	폭풍해일
+tide table	조석표
+tidal range	조차
+tide gauge	검조기
+high water level	고조위
+low water level	저조위
+mean sea level	평균해수면
+seabed	해저면
+sea bed	해저면
+soft ground	연약지반
+soft soil	연약토
+bathymetric survey	수심측량
+bathymetry	수심
+design criteria	설계기준
+design standard	설계기준
+# settlement	침하
+# consolidation	압밀
+
+# ── 준설·매립
+dredging volume	준설량
+dredged volume	준설량
+dredging quantity	준설량
+dredging	준설
+dredged material	준설토
+dredger	준설선
+reclamation	매립
+land reclamation	매립
+disposal area	투기장
+spoil disposal	준설토 투기
+
+# ── 장비·선박
+floating crane	기중기선
+crane barge	기중기선
+barge	바지선
+tugboat	예인선
+work vessel	작업선
+
+# ── 시공·공정
+curing	양생	-cancer disease patient illness meat ham bacon uv uv_resin epoxy_resin
+cure	양생	+concrete cement mortar grout* epoxy shotcrete formwork slab cure_time cure_temperature full_cure -uv uv_resin epoxy_resin adhesive_cure cure_the_adhesive disease* infection* patient* cancer illness* breach
+formwork	거푸집
+rebar	철근
+reinforcing bar	철근
+backfill	뒤채움	-missing_data missing_row missing_value missing_record missing_event missing_metric dataset database query queries data_migration schema_migration new_hire hiring vacan* headcount backfill_data data_backfill backfill_job backfill_task backfill_script backfill_historical backfill_the_historical backfill_old backfill_past backfill_events backfill_users backfill_embeddings backfill_the_position backfill_the_last_7_days backfill_the_last_30_days backfill_the_last_90_days backfill_the_last_week backfill_the_last_month backfill_the_last_year rows_for run_a_backfill backfill_completed_successfully new_table new_column the_api api_call* api_key* api_request*
+backfilling	뒤채움	-missing_data missing_row missing_value missing_record missing_event missing_metric dataset database query queries data_migration schema_migration new_hire hiring vacan* headcount backfilling_data data_backfilling
+cofferdam	가물막이
+non-working days	비작업일
+weather downtime	기상 작업중지
+construction period	공사기간
+construction schedule	공정표
+critical path	주공정
+method statement	시공계획서
+shop drawing	시공상세도
+as-built drawing	준공도면
+safety officer	안전관리자
+construction specification	공사시방서
+# specification	시방서
+
+# ── 적산·계약
+quantity takeoff	수량산출
+quantity take-off	수량산출
+bill of quantities	내역서
+unit price	단가
+unit cost	단가
+price survey	물가조사
+standard market unit price	표준시장단가
+engineer's estimate	설계가
+cost estimate	공사비 산출	+preliminary_cost detailed_cost construction contract* engineer* tender bid quantit* civil harbor harbour port
+change order	설계변경	+construction contract* engineer* tender claim a_change_order the_change_order this_change_order each_change_order change_order_request change_order_form change_order_log change_order_amount change_order_no change_order_notice change_order_proposal approved_change_order approve_change_order pending_change_order issued_change_order signed_change_order change_order_claim* -refund* cart checkout
+design change	설계변경	+design_change_notice design_change_request design_change_order design_change_log construction contract* engineer* structur* drawing site civil harbor harbour port
+value engineering	설계VE
+# survey	조사
+# contractor	시공사
+
+# ── 설계·하중·지반 (v6.0.4)
+bearing capacity	지지력
+factor of safety	안전율
+safety factor	안전율
+design life	설계수명
+dead load	고정하중
+live load	활하중	-load_balanc* website web_page the_page servers web_server* streaming live_stream* live_load_the
+seismic load	지진하중
+wind load	풍하중
+load combination	하중조합
+earth pressure	토압
+active earth pressure	주동토압
+passive earth pressure	수동토압
+hydrostatic pressure	정수압
+uplift pressure	양압력
+surcharge load	상재하중
+surcharge	상재하중	+soil soft_ground kpa kn kn/m2 t/m2 tf/m2 tonf embankment retaining earth_pressure live_load dead_load backfill sheet_pile surcharge_load uniform_surcharge crane_surcharge surcharge_behind on_the_wall behind_the_wall lateral_pressure surcharge_pressure ground_surface apron preload* vertical_drain* consolidation settlement bearing_capacity seismic_load wave_force -$ %_surcharge fuel bunker congestion weekend overtime holiday peak_season late_payment surcharge_applies charge* fee tariff* invoice* payment* card per_day per_teu per_ton per_container teu tugboat pilotage berth_surcharge mooring_surcharge port_surcharge terminal_surcharge handling_surcharge
+sliding	활동	+overturning
+overturning	전도	+sliding stability overturning_moment caisson factor_of_safety safety_factor resisting retaining quay breakwater against_overturning overturning_check overturning_failure -ruling lawsuit* court verdict* precedent* conviction* ban vote* election* judge* government market supreme
+return period	재현기간	+wave* storm_surge typhoon* rainfall flood* seismic earthquake design_wave* design_flood* design_wind wind_speed wind_load* years yr year_return_period -business_days warranty refund* shipping purchase* exchange* receipt customer* in_business
+wave force	파력
+wave direction	파향
+wave run-up	처오름
+wave runup	처오름
+crest width	마루폭
+berthing energy	접안에너지
+design high water level	설계고조위
+chart datum	기본수준면
+boring log	시추주상도	-wants_to_read nobody my_life diary app log_file what_a
+standard penetration test	표준관입시험
+soil profile	지층 단면
+ground improvement	지반개량
+sand compaction pile	모래다짐말뚝
+deep cement mixing	심층혼합처리
+construction joint	시공이음
+expansion joint	신축이음
+concrete cover	피복두께	-manhole* in_a_well over_a_well on_the_well in_the_well over_the_well of_the_well water_well lid* stolen septic* his_foot her_foot
+concrete placement	콘크리트 타설
+concrete placing	콘크리트 타설
+concrete pouring	콘크리트 타설
+crown concrete	상치콘크리트
+compressive strength	압축강도
+tensile strength	인장강도
+yield strength	항복강도
+temporary works	가설공사	-art_exhibition works_of_art artist* artwork* museum gallery exhibition
+silt curtain	오탁방지막
+silt protector	오탁방지막
+unit weight	단위중량
+saturated unit weight	포화단위중량
+submerged unit weight	수중단위중량
+internal friction angle	내부마찰각
+angle of internal friction	내부마찰각
+friction angle	내부마찰각
+shear strength	전단강도
+shear force	전단력
+bending moment	휨모멘트
+axial force	축력
+elastic modulus	탄성계수
+modulus of elasticity	탄성계수
+poisson's ratio	포아송비
+void ratio	간극비
+plasticity index	소성지수
+liquid limit	액성한계
+plastic limit	소성한계
+coefficient of permeability	투수계수
+allowable bearing capacity	허용지지력
+ultimate bearing capacity	극한지지력
+allowable stress	허용응력
+consolidation settlement	압밀침하량
+residual settlement	잔류침하량
+allowable settlement	허용침하량
+crown elevation	마루높이
+crown height	마루높이	+breakwater* seawall* revetment* caisson* parapet* crest wave_height wave_overtopping
+design water depth	설계수심
+design wave height	설계파고
+design wave period	설계파 주기
+tide level	조위
+tidal level	조위
+design tide level	설계조위
+pile length	말뚝 길이	-carpet* rug* fabric towel* velvet yarn
+pile diameter	말뚝 지름
+pile spacing	말뚝 간격
+pile head	말뚝머리
+embedment length	근입장
+embedment depth	근입깊이
+rubble stone	사석
+foundation rubble	기초사석
+armor rock	피복석
+armour rock	피복석
+filling sand	속채움 모래
+foot protection block	근고블록
+toe protection block	근고블록
+scour mat	세굴방지매트
+anti-scour mat	세굴방지매트
+scour protection mat	세굴방지매트
+concrete strength	콘크리트 강도
+dredging depth	준설수심
+design dredging depth	설계 준설수심
+dredging line	준설 계획선
+existing seabed	기존 해저면
+geotextile	지오텍스타일
+geosynthetic	토목섬유

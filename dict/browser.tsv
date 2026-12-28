@@ -1,0 +1,59 @@
+# 브라우저(Chrome / Edge / Firefox / Brave) 전용 문맥 사전
+# History(역사·기록)와 Cast(출연진)는 웹 글의 제목으로도 자주 나와 꺼 두었다. "방문 기록"·"전송"으로 굳히지 않는다.
+Home	홈
+Back	뒤로
+Forward	앞으로
+Reload	새로 고침
+Refresh	새로 고침
+Stop	중지
+New tab	새 탭
+New window	새 창
+New Incognito window	새 시크릿 창
+New InPrivate window	새 InPrivate 창
+New Private Window	새 사생활 보호 창
+Bookmarks	북마크
+Favorites	즐겨찾기
+# History	방문 기록
+Downloads	다운로드
+Extensions	확장 프로그램
+# Cast	전송
+Find	찾기
+Print	인쇄
+More tools	도구 더 보기
+Developer tools	개발자 도구
+Inspect	검사
+View page source	페이지 소스 보기
+Save page as	페이지를 다른 이름으로 저장
+Translate to Korean	한국어로 번역
+Create shortcut	바로 가기 만들기
+Task manager	작업 관리자
+Clear browsing data	인터넷 사용 기록 삭제
+Settings	설정
+Help	도움말
+Exit	종료
+Mute site	사이트 음소거
+Unmute site	사이트 음소거 해제
+Pin	고정
+Unpin	고정 해제
+Duplicate	복제
+Close tab	탭 닫기
+Close other tabs	다른 탭 닫기
+Close tabs to the right	오른쪽 탭 닫기
+Reopen closed tab	닫은 탭 다시 열기
+Add tab to new group	새 그룹에 탭 추가
+Move tab to new window	새 창으로 탭 이동
+Reading list	읽기 목록
+Side panel	측면 패널
+Passwords and autofill	비밀번호 및 자동 완성
+Privacy and security	개인정보 보호 및 보안
+Performance	성능
+Appearance	모양
+Search engine	검색 엔진
+Default browser	기본 브라우저
+On startup	시작 그룹
+Languages	언어
+Accessibility	접근성
+System	시스템
+Reset settings	설정 재설정
+About Chrome	Chrome 정보
+About Microsoft Edge	Microsoft Edge 정보

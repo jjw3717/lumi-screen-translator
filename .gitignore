@@ -1,0 +1,44 @@
+# Personal settings, API keys, tokens, and runtime caches (NEVER commit)
+settings.txt
+*.tmp
+translation-cache.tsv
+region-memory.tsv
+.lumi-write-test-*
+__pycache__/
+data-*/
+paddlex-venv/
+*.log
+*.bak
+release-private-words.txt
+
+# Compiled binaries & large model/runtime assets (distributed via GitHub Releases ZIP)
+*.exe
+*.dll
+*.pdb
+*.bin
+*.onnx
+*.wasm
+*.traineddata
+*.spm
+*.lib
+*.pdmodel
+*.pdiparams
+*.argosmodel
+*.zip
+*.7z
+
+# Rust build artifacts
+source/rust-ocr/target/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
+
+# Always part of the repository
+!/LICENSE.txt
+!/README.md
+!/docs/
+!/docs/*.png

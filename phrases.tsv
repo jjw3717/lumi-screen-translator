@@ -1,0 +1,2852 @@
+Settings	설정
+Display language	표시 언어
+Notifications	알림
+Ready to save	저장 준비 완료
+Changes saved	저장 완료
+Save changes	변경 저장
+Cancel	취소
+Save	저장
+Save as	다른 이름으로 저장
+Save all	모두 저장
+Don't save	저장 안 함
+Do not save	저장 안 함
+Apply	적용
+Close	닫기
+Close all	모두 닫기
+Close others	다른 항목 닫기
+Close window	창 닫기
+Close tab	탭 닫기
+Open	열기
+Open file	파일 열기
+Open folder	폴더 열기
+Open recent	최근 항목 열기
+Open in new tab	새 탭에서 열기
+Open in new window	새 창에서 열기
+Open link	링크 열기
+Open settings	설정 열기
+New	새로 만들기
+New file	새 파일
+New folder	새 폴더
+New window	새 창
+New tab	새 탭
+New project	새 프로젝트
+New document	새 문서
+File	파일
+Files	파일
+Edit	편집
+View	보기
+Help	도움말
+Search	검색
+Find	찾기
+Find next	다음 찾기
+Find previous	이전 찾기
+Find and replace	찾기 및 바꾸기
+Find in files	파일에서 찾기
+Replace	바꾸기
+Replace all	모두 바꾸기
+Copy	복사
+Copy all	모두 복사
+Copy path	경로 복사
+Copy relative path	상대 경로 복사
+Copy link	링크 복사
+Copy link address	링크 주소 복사
+Copy image	이미지 복사
+Copy text	텍스트 복사
+Paste	붙여넣기
+Paste without formatting	서식 없이 붙여넣기
+Cut	잘라내기
+Delete	삭제
+Delete all	모두 삭제
+Delete permanently	영구 삭제
+Remove	제거
+Remove all	모두 제거
+Rename	이름 바꾸기
+Duplicate	복제
+Move	이동
+Move up	위로 이동
+Move down	아래로 이동
+Move to trash	휴지통으로 이동
+Undo	실행 취소
+Redo	다시 실행
+Refresh	새로 고침
+Reload	새로 고침
+Reload window	창 새로 고침
+Retry	다시 시도
+Try again	다시 시도
+Next	다음
+Back	뒤로
+Go back	뒤로 가기
+Forward	앞으로
+Go forward	앞으로 가기
+Previous	이전
+Continue	계속
+Skip	건너뛰기
+Skip all	모두 건너뛰기
+Finish	완료
+Done	완료
+Complete	완료
+Completed	완료됨
+OK	확인
+Okay	확인
+Confirm	확인
+Yes	예
+No	아니요
+Yes to all	모두 예
+No to all	모두 아니요
+Accept	허용
+Accept all	모두 허용
+Decline	거절
+Reject	거부
+Reject all	모두 거부
+Allow	허용
+Allow once	한 번만 허용
+Always allow	항상 허용
+Deny	거부
+Block	차단
+Unblock	차단 해제
+Ignore	무시
+Ignore all	모두 무시
+Dismiss	닫기
+Dismiss all	모두 닫기
+Not now	나중에
+Later	나중에
+Remind me later	나중에 알림
+Never	사용 안 함
+Always	항상
+Default	기본값
+Defaults	기본값
+Auto	자동
+Automatic	자동
+Manual	수동
+Custom	사용자 지정
+None	없음
+All	전체
+Any	모두
+Other	기타
+More	더 보기
+Show more	더 보기
+Show less	접기
+See more	더 보기
+See all	모두 보기
+View all	모두 보기
+Learn more	자세히 알아보기
+Read more	더 읽기
+Details	자세히
+More details	자세히 보기
+Hide details	세부 정보 숨기기
+Info	정보
+Information	정보
+About	정보
+Overview	개요
+Summary	요약
+Description	설명
+Notes	메모
+Comments	댓글
+Comment	댓글
+Reply	답글
+Share	공유
+Send	보내기
+Submit	제출
+Post	게시
+Publish	게시
+Unpublish	게시 취소
+Draft	초안
+Preview	미리 보기
+Print	인쇄
+Export	내보내기
+Import	가져오기
+Download	다운로드
+Downloads	다운로드
+Upload	업로드
+Sync	동기화
+Sync now	지금 동기화
+Syncing	동기화 중
+Synced	동기화됨
+Backup	백업
+Restore	복원
+Restore defaults	기본값 복원
+Reset	초기화
+Reset all	모두 초기화
+Reset to default	기본값으로 초기화
+Clear	지우기
+Clear all	모두 지우기
+Clear history	기록 지우기
+Clear cache	캐시 지우기
+Select	선택
+Select all	모두 선택
+Deselect	선택 해제
+Deselect all	모두 선택 해제
+Invert selection	선택 반전
+Choose	선택
+Choose file	파일 선택
+Select a file	파일 선택
+Select a folder	폴더 선택
+Select folder	폴더 선택
+Browse	찾아보기
+Browse files	파일 찾아보기
+Sort	정렬
+Sort by	정렬 기준
+Filter	필터
+Filters	필터
+Group by	그룹화 기준
+Expand	펼치기
+Expand all	모두 펼치기
+Collapse	접기
+Collapse all	모두 접기
+Show	표시
+Hide	숨기기
+Show all	모두 표시
+Hide all	모두 숨기기
+Toggle	전환
+Pin	고정
+Unpin	고정 해제
+Lock	잠금
+Unlock	잠금 해제
+Freeze	고정
+Unfreeze	고정 해제
+Enable	사용
+Enabled	사용 중
+Disable	사용 안 함
+Disabled	사용 안 함
+Turn on	켜기
+Turn off	끄기
+On	켜짐
+Off	꺼짐
+Active	활성
+Inactive	비활성
+Online	온라인
+Offline	오프라인
+Working offline	오프라인으로 작업 중
+Connected	연결됨
+Disconnected	연결 끊김
+Connecting	연결 중
+Connection lost	연결이 끊어졌습니다.
+Reconnect	다시 연결
+Reconnecting	다시 연결 중
+Loading	불러오는 중
+Loading changes	변경 사항 불러오는 중
+Please wait	잠시 기다려 주세요
+Processing	처리 중
+Preparing	준비 중
+Checking	확인 중
+Verifying	확인 중
+Saving	저장 중
+Saved	저장됨
+Deleting	삭제 중
+Uploading	업로드 중
+Downloading	다운로드 중
+Installing	설치 중
+Installed	설치됨
+Uninstalling	제거 중
+Updating	업데이트 중
+Up to date	최신 상태
+You're up to date	최신 상태입니다.
+Update	업데이트
+Updates	업데이트
+Update now	지금 업데이트
+Update available	업데이트 있음
+Check for updates	업데이트 확인
+Install	설치
+Uninstall	제거
+Reinstall	다시 설치
+Upgrade	업그레이드
+Downgrade	다운그레이드
+Pending	대기 중
+In progress	진행 중
+Running	실행 중
+Paused	일시 중지됨
+Stopped	중지됨
+Failed	실패
+Success	성공
+Succeeded	성공
+Warning	경고
+Warnings	경고
+Error	오류
+Errors	오류
+Critical	심각
+Info	정보
+Unknown	알 수 없음
+Available	사용 가능
+Unavailable	사용 불가
+Required	필수
+Optional	선택 사항
+Recommended	권장
+Deprecated	지원 중단
+Experimental	실험적 기능
+Beta	베타
+New feature	새 기능
+Coming soon	출시 예정
+Start	시작
+Stop	중지
+Pause	일시 중지
+Resume	계속
+Play	재생
+Restart	다시 시작
+Restart now	지금 다시 시작
+Reboot	다시 시작
+Shut down	종료
+Sleep	절전
+Hibernate	최대 절전
+Sign in	로그인
+Sign out	로그아웃
+Sign up	회원가입
+Log in	로그인
+Log out	로그아웃
+Login	로그인
+Logout	로그아웃
+Register	가입
+Create account	계정 만들기
+Forgot password	비밀번호 찾기
+Reset password	비밀번호 재설정
+Change password	비밀번호 변경
+Password	비밀번호
+Current password	현재 비밀번호
+New password	새 비밀번호
+Confirm password	비밀번호 확인
+Username	사용자 이름
+User name	사용자 이름
+Email	이메일
+Email address	이메일 주소
+Phone number	전화번호
+Verification code	인증 코드
+Two-factor authentication	2단계 인증
+Remember me	로그인 상태 유지
+Keep me signed in	로그인 유지
+Stay signed in	로그인 상태 유지
+Switch account	계정 전환
+Add account	계정 추가
+Manage account	계정 관리
+Account	계정
+Accounts	계정
+Account settings	계정 설정
+Profile	프로필
+Edit profile	프로필 편집
+My profile	내 프로필
+Dashboard	대시보드
+Home	홈
+Explore	탐색
+Discover	둘러보기
+Activity	활동
+Recent	최근 항목
+Recent files	최근 파일
+Recent projects	최근 프로젝트
+History	기록
+Favorites	즐겨찾기
+Add to favorites	즐겨찾기에 추가
+Remove from favorites	즐겨찾기에서 제거
+Bookmarks	북마크
+Bookmark	북마크
+Starred	별표 표시됨
+Pinned	고정됨
+Archived	보관됨
+Archive	보관
+Unarchive	보관 해제
+Trash	휴지통
+Empty trash	휴지통 비우기
+General	일반
+Appearance	모양
+Theme	테마
+Color theme	색 테마
+Light	라이트
+Dark	다크
+Light mode	라이트 모드
+Dark mode	다크 모드
+System default	시스템 기본값
+High contrast	고대비
+Font	글꼴
+Font family	글꼴
+Font size	글꼴 크기
+Zoom	확대/축소
+Zoom in	확대
+Zoom out	축소
+Reset zoom	확대/축소 초기화
+Full screen	전체 화면
+Exit full screen	전체 화면 종료
+Layout	레이아웃
+Sidebar	사이드바
+Primary sidebar	기본 사이드바
+Secondary sidebar	보조 사이드바
+Panel	패널
+Status bar	상태 표시줄
+Activity bar	작업 막대
+Menu bar	메뉴 모음
+Toolbar	도구 모음
+Title bar	제목 표시줄
+Tab bar	탭 표시줄
+Minimap	미니맵
+Breadcrumbs	이동 경로
+Word wrap	자동 줄바꿈
+Line numbers	줄 번호
+Language	언어
+Languages	언어
+Region	지역
+Time zone	시간대
+Date and time	날짜 및 시간
+English	영어
+Korean	한국어
+Privacy	개인정보
+Privacy policy	개인정보 처리방침
+Privacy settings	개인정보 설정
+Terms of service	서비스 약관
+Terms and conditions	이용약관
+License	라이선스
+Licenses	라이선스
+Security	보안
+Permissions	권한
+Access denied	접근이 거부되었습니다.
+Permission denied	권한이 없습니다.
+Unauthorized	인증되지 않음
+Forbidden	접근 금지
+Not found	찾을 수 없음
+Page not found	페이지를 찾을 수 없습니다.
+Something went wrong	문제가 발생했습니다.
+Unexpected error	예기치 않은 오류가 발생했습니다.
+Network	네트워크
+Network and Internet	네트워크 및 인터넷
+Proxy	프록시
+Proxy settings	프록시 설정
+Offline mode	오프라인 모드
+Storage	저장 공간
+Disk space	디스크 공간
+Memory	메모리
+Performance	성능
+Accessibility	접근성
+Advanced	고급
+Advanced settings	고급 설정
+Preferences	환경설정
+Options	옵션
+Configuration	구성
+Configure	구성
+Manage	관리
+Customize	사용자 지정
+Personalize	개인 설정
+Personalization	개인 설정
+System	시스템
+Devices	장치
+Audio	오디오
+Sound	소리
+Volume	볼륨
+Mute	음소거
+Unmute	음소거 해제
+Microphone	마이크
+Camera	카메라
+Video	비디오
+Display	디스플레이
+Screen	화면
+Resolution	해상도
+Brightness	밝기
+Battery	배터리
+Power	전원
+Keyboard	키보드
+Keyboard shortcuts	바로 가기 키
+Shortcuts	단축키
+Mouse	마우스
+Touchpad	터치패드
+Clipboard	클립보드
+Downloads folder	다운로드 폴더
+File name	파일 이름
+File type	파일 형식
+File size	파일 크기
+Folder	폴더
+Folders	폴더
+Directory	디렉터리
+Path	경로
+Location	위치
+Size	크기
+Type	유형
+Name	이름
+Title	제목
+Label	레이블
+Tag	태그
+Tags	태그
+Category	카테고리
+Categories	카테고리
+Status	상태
+State	상태
+Priority	우선순위
+Date	날짜
+Date modified	수정한 날짜
+Date created	만든 날짜
+Last modified	최근 수정
+Last updated	최근 업데이트
+Created	생성됨
+Updated	업데이트됨
+Modified	수정됨
+Owner	소유자
+Author	작성자
+Assignee	담당자
+Reviewer	검토자
+Reviewers	검토자
+Members	멤버
+Team	팀
+Organization	조직
+Workspace	작업 영역
+Workspaces	작업 영역
+Project	프로젝트
+Projects	프로젝트
+Document	문서
+Documents	문서
+Image	이미지
+Images	이미지
+Photo	사진
+Photos	사진
+Attachment	첨부 파일
+Attachments	첨부 파일
+Link	링크
+Links	링크
+URL	URL
+Read only	읽기 전용
+Write	쓰기
+Overwrite	덮어쓰기
+Keep both	둘 다 유지
+Skip this file	이 파일 건너뛰기
+Replace the file	파일 바꾸기
+Discard	버리기
+Discard changes	변경 사항 버리기
+Discard all changes	모든 변경 사항 버리기
+Unsaved changes	저장하지 않은 변경 사항
+Do you want to save your changes	변경 사항을 저장할까요?
+Are you sure	계속할까요?
+This action cannot be undone	이 작업은 되돌릴 수 없습니다.
+Restart the app to apply these changes	변경 사항을 적용하려면 앱을 다시 시작하세요.
+No results	검색 결과 없음
+No results found	검색 결과 없음
+No matches	일치하는 항목 없음
+No matches found	일치하는 항목 없음
+No items	항목 없음
+No items found	항목 없음
+No data	데이터 없음
+No data available	사용 가능한 데이터 없음
+Empty	비어 있음
+Nothing to show	표시할 항목이 없습니다.
+Search results	검색 결과
+Recent searches	최근 검색
+Clear recent	최근 항목 지우기
+Match case	대/소문자 구분
+Match whole word	단어 단위로
+Use regular expression	정규식 사용
+Include	포함
+Exclude	제외
+Tools	도구
+Extensions	확장 프로그램
+Plugins	플러그인
+Plugin	플러그인
+Add-ons	추가 기능
+Marketplace	마켓플레이스
+Install extension	확장 프로그램 설치
+Installed extensions	설치된 확장 프로그램
+Recommended extensions	권장 확장 프로그램
+Command palette	명령 팔레트
+Quick open	빠른 열기
+Go to file	파일로 이동
+Go to line	줄로 이동
+Go to symbol	기호로 이동
+Go to definition	정의로 이동
+Go to references	참조로 이동
+Peek definition	정의 미리 보기
+Format document	문서 서식
+Format selection	선택 영역 서식
+Refactor	리팩터링
+Quick fix	빠른 수정
+Show fixes	수정 사항 표시
+Code actions	코드 작업
+Problems	문제
+Output	출력
+Debug console	디버그 콘솔
+Terminal	터미널
+New terminal	새 터미널
+Split terminal	터미널 분할
+Kill terminal	터미널 종료
+Clear terminal	터미널 지우기
+Ports	포트
+Run	실행
+Run without debugging	디버깅 없이 실행
+Start debugging	디버깅 시작
+Stop debugging	디버깅 중지
+Restart debugging	디버깅 다시 시작
+Run and debug	실행 및 디버그
+Step over	단위 실행
+Step into	단계별 실행
+Step out	단계별 나가기
+Continue debugging	계속
+Breakpoints	중단점
+Call stack	호출 스택
+Variables	변수
+# [2026-11-27 개발 용어는 dict\code.tsv 로] Watch	조사식
+Explorer	탐색기
+Outline	개요
+Timeline	타임라인
+Source control	소스 제어
+Version control	버전 제어
+Repository	저장소
+Repositories	저장소
+Clone repository	저장소 복제
+Initialize repository	저장소 초기화
+Open repository	저장소 열기
+Commit	커밋
+Commits	커밋
+Commit message	커밋 메시지
+Commit all	모두 커밋
+Commit staged	스테이징된 항목 커밋
+Commit and push	커밋 및 푸시
+Commit and sync	커밋 및 동기화
+Amend	수정 커밋
+Undo last commit	마지막 커밋 취소
+# [2026-11-27 개발 용어는 dict\code.tsv 로] Stage	스테이징
+Stage changes	변경 사항 스테이징
+Stage all changes	모든 변경 사항 스테이징
+Unstage	스테이징 취소
+Unstage changes	변경 사항 스테이징 취소
+Unstage all changes	모든 변경 사항 스테이징 취소
+Staged changes	스테이징된 변경 사항
+Changes	변경 사항
+Unstaged changes	스테이징되지 않은 변경 사항
+Untracked	추적되지 않음
+Untracked files	추적되지 않은 파일
+Merge changes	병합 변경 사항
+Merge conflicts	병합 충돌
+Resolve conflicts	충돌 해결
+Accept current change	현재 변경 사항 수락
+Accept incoming change	수신 변경 사항 수락
+Accept both changes	두 변경 사항 모두 수락
+Compare changes	변경 사항 비교
+Review changes	변경 사항 검토
+View changes	변경 사항 보기
+# [2026-11-27 개발 용어는 dict\code.tsv 로] Branch	브랜치
+Branches	브랜치
+Current branch	현재 브랜치
+Create branch	브랜치 만들기
+Create new branch	새 브랜치 만들기
+Switch branch	브랜치 전환
+# [2026-11-27 겹침 정리] Checkout	체크아웃
+Checkout branch	브랜치 체크아웃
+Delete branch	브랜치 삭제
+Rename branch	브랜치 이름 바꾸기
+Merge	병합
+Merge branch	브랜치 병합
+Rebase	리베이스
+Rebase branch	브랜치 리베이스
+Cherry-pick	체리픽
+Pull	풀
+Pull from	풀 가져오기
+Push	푸시
+Push to	푸시 대상
+Force push	강제 푸시
+Fetch	가져오기
+Fetch all	모두 가져오기
+Sync changes	변경 사항 동기화
+Publish branch	브랜치 게시
+Stash	스태시
+Stash changes	변경 사항 임시 저장
+Pop stash	스태시 꺼내기
+Apply stash	스태시 적용
+Drop stash	스태시 삭제
+Stashes	스태시
+Remotes	원격 저장소
+Remote	원격
+Add remote	원격 저장소 추가
+Pull request	풀 리퀘스트
+Pull requests	풀 리퀘스트
+Create pull request	풀 리퀘스트 만들기
+Merge pull request	풀 리퀘스트 병합
+Close pull request	풀 리퀘스트 닫기
+Draft pull request	초안 풀 리퀘스트
+Open pull requests	열린 풀 리퀘스트
+Issues	이슈
+# [2026-11-27 개발 용어는 dict\code.tsv 로] Issue	이슈
+New issue	새 이슈
+Create issue	이슈 만들기
+Close issue	이슈 닫기
+Reopen issue	이슈 다시 열기
+Releases	릴리스
+Release	릴리스
+Release notes	릴리스 노트
+Changelog	변경 로그
+What's new	새로운 기능
+Diff	변경 비교
+Open changes	변경 사항 열기
+Open file	파일 열기
+Show in folder	폴더에서 보기
+Reveal in File Explorer	파일 탐색기에서 열기
+Show in Explorer	탐색기에서 보기
+Open in integrated terminal	통합 터미널에서 열기
+Getting started	시작하기
+Get started	시작하기
+Quick start	빠른 시작
+Tutorial	튜토리얼
+Guide	가이드
+Documentation	문서
+Docs	문서
+Reference	참조
+API reference	API 참조
+Examples	예제
+Samples	샘플
+Templates	템플릿
+Community	커뮤니티
+Support	지원
+Customer support	고객 지원
+Contact us	문의하기
+Contact support	지원팀에 문의
+Feedback	피드백
+Send feedback	피드백 보내기
+Report a bug	버그 신고
+Report issue	문제 신고
+Report a problem	문제 신고
+Request a feature	기능 요청
+Help center	도움말 센터
+FAQ	자주 묻는 질문
+Frequently asked questions	자주 묻는 질문
+Knowledge base	기술 자료
+Pricing	요금제
+Plans	요금제
+Plan	요금제
+Free	무료
+Free plan	무료 요금제
+Free trial	무료 체험
+Start free trial	무료 체험 시작
+Pro	Pro
+Upgrade to Pro	Pro로 업그레이드
+Billing	결제
+Subscription	구독
+Manage subscription	구독 관리
+Cancel subscription	구독 취소
+Payment	결제
+Payment method	결제 수단
+Invoice	청구서
+Invoices	청구서
+Credits	크레딧
+Usage	사용량
+Limits	한도
+Quota	할당량
+Try GitLens Pro	GitLens Pro 체험
+Or sign in	또는 로그인
+Commit graph	커밋 그래프
+Worktrees	워크트리
+Worktree	워크트리
+Create worktree	워크트리 만들기
+File history	파일 기록
+Line history	줄 기록
+Search commits	커밋 검색
+Compare	비교
+Compare references	참조 비교
+Inspect	검사
+Autolinks	자동 링크
+Launchpad	런치패드
+Chat	채팅
+New chat	새 채팅
+Ask	질문하기
+Generate	생성
+Regenerate	다시 생성
+Explain	설명
+Fix	수정
+Optimize	최적화
+Summarize	요약
+Translate	번역
+Translation	번역
+Prompt	프롬프트
+Model	모델
+Models	모델
+Agent	에이전트
+Agents	에이전트
+Context	컨텍스트
+Attachments	첨부 파일
+Stop generating	생성 중지
+Copy code	코드 복사
+Insert at cursor	커서 위치에 삽입
+Run in terminal	터미널에서 실행
+Apply in editor	편집기에 적용
+Approve	승인
+Allow all	모두 허용
+Review	검토
+Feedback	피드백
+Helpful	도움이 됨
+Not helpful	도움이 안 됨
+Inbox	받은 편지함
+# [2026-11-27 겹침 정리] Sent	보낸 편지함
+Spam	스팸
+Unread	읽지 않음
+Mark as read	읽음으로 표시
+Mark as unread	읽지 않음으로 표시
+Mark all as read	모두 읽음으로 표시
+Mute notifications	알림 음소거
+Unmute notifications	알림 음소거 해제
+Do not disturb	방해 금지
+Calendar	일정
+Events	이벤트
+Schedule	일정
+Today	오늘
+Yesterday	어제
+Tomorrow	내일
+This week	이번 주
+Last week	지난주
+This month	이번 달
+Last month	지난달
+All time	전체 기간
+Just now	방금 전
+Now	지금
+Online	온라인
+Away	자리 비움
+# [2026-11-27 겹침 정리] Busy	바쁨
+Invite	초대
+Invite people	사용자 초대
+Invite members	멤버 초대
+Copy invite link	초대 링크 복사
+Join	참여
+Leave	나가기
+Create	만들기
+Add	추가
+Add new	새로 추가
+Edit	편집
+Update	업데이트
+Modify	수정
+Change	변경
+Switch	전환
+Select	선택
+Choose	선택
+Pick	선택
+Set	설정
+Configure	구성
+Test	테스트
+Test connection	연결 테스트
+Verify	확인
+Validate	유효성 검사
+Build	빌드
+Rebuild	다시 빌드
+Clean	정리
+Deploy	배포
+Deployment	배포
+Deployments	배포
+Environment	환경
+Environments	환경
+Production	프로덕션
+Staging	스테이징
+Development	개발
+Local	로컬
+Cloud	클라우드
+Server	서버
+Client	클라이언트
+Database	데이터베이스
+Logs	로그
+View logs	로그 보기
+Export logs	로그 내보내기
+Metrics	지표
+Analytics	분석
+Reports	보고서
+Insights	인사이트
+Alerts	경고
+Monitoring	모니터링
+Health	상태
+Tasks	작업
+Task	작업
+To do	할 일
+To-do	할 일
+In review	검토 중
+Blocked	차단됨
+Completed tasks	완료된 작업
+All tasks	모든 작업
+My tasks	내 작업
+Assigned to me	나에게 할당됨
+Created by me	내가 만든 항목
+Mentioned	멘션됨
+Following	팔로잉
+Followers	팔로워
+Public	공개
+Private	비공개
+Internal	내부
+Shared with me	나와 공유됨
+Anyone with the link	링크가 있는 모든 사용자
+Can view	보기 가능
+Can edit	편집 가능
+Can comment	댓글 가능
+Admin	관리자
+Administrator	관리자
+Editor	편집자
+Viewer	뷰어
+Guest	게스트
+Member	멤버
+Role	역할
+Roles	역할
+Access	액세스
+Manage access	액세스 관리
+Request access	액세스 요청
+Grant access	액세스 권한 부여
+Revoke	철회
+Revoke access	액세스 취소
+API key	API 키
+API keys	API 키
+Create API key	API 키 만들기
+Copy key	키 복사
+Secret	시크릿
+Secrets	시크릿
+Token	토큰
+Tokens	토큰
+Access token	액세스 토큰
+Generate token	토큰 생성
+SSH keys	SSH 키
+GPG keys	GPG 키
+Webhooks	웹훅
+Integrations	연동
+Connected apps	연결된 앱
+Connect	연결
+Disconnect	연결 해제
+Authorize	권한 부여
+Authorized	권한 부여됨
+Sign in with Google	Google로 로그인
+Sign in with GitHub	GitHub로 로그인
+Sign in with Microsoft	Microsoft로 로그인
+Sign in with Apple	Apple로 로그인
+Continue with Google	Google로 계속하기
+Continue with GitHub	GitHub로 계속하기
+Continue with Microsoft	Microsoft로 계속하기
+Continue with email	이메일로 계속하기
+Or continue with	또는 다음으로 계속
+Already have an account	이미 계정이 있으신가요?
+Don't have an account	계정이 없으신가요?
+Create a free account	무료 계정 만들기
+Agree and continue	동의 및 계속
+I agree to the terms	약관에 동의합니다.
+Cookie settings	쿠키 설정
+Accept cookies	쿠키 허용
+Reject all cookies	모든 쿠키 거부
+Manage preferences	환경설정 관리
+Save preferences	설정 저장
+Subscribe	구독
+Unsubscribe	구독 취소
+Follow	팔로우
+Unfollow	언팔로우
+Like	좋아요
+Unlike	좋아요 취소
+Love	좋아요
+Bookmark	북마크
+Save for later	나중에 보기 위해 저장
+Copy URL	URL 복사
+Embed	임베드
+Download image	이미지 다운로드
+Download video	동영상 다운로드
+Save image as	이미지를 다른 이름으로 저장
+Open image in new tab	새 탭에서 이미지 열기
+View page source	페이지 소스 보기
+Inspect element	요소 검사
+Developer tools	개발자 도구
+Extensions	확장 프로그램
+Incognito	시크릿 모드
+New incognito window	새 시크릿 창
+New private window	새 사생활 보호 창
+Reading list	읽기 목록
+Translate to Korean	한국어로 번역
+Always translate	항상 번역
+Never translate	번역 안 함
+Show original	원문 보기
+Show translation	번역 보기
+Undo close tab	닫은 탭 다시 열기
+Reopen closed tab	닫은 탭 다시 열기
+Mute site	사이트 음소거
+Unmute site	사이트 음소거 해제
+Duplicate tab	탭 복제
+Pin tab	탭 고정
+Unpin tab	탭 고정 해제
+Close tabs to the right	오른쪽 탭 모두 닫기
+Close other tabs	다른 탭 모두 닫기
+Reload this page	이 페이지 새로 고침
+Add bookmark	북마크 추가
+Bookmark manager	북마크 관리자
+Show bookmarks bar	북마크바 표시
+Clear browsing data	인터넷 사용 기록 삭제
+Autofill	자동 완성
+Passwords	비밀번호
+Payment methods	결제 수단
+Addresses	주소
+Site settings	사이트 설정
+Pop-ups and redirects	팝업 및 리디렉션
+Cookies	쿠키
+Cache	캐시
+Cached images and files	캐시된 이미지 및 파일
+Browsing history	방문 기록
+Download history	다운로드 기록
+Safe browsing	세이프 브라우징
+Enhanced protection	향상된 보호
+Standard protection	표준 보호
+No protection	보호 안 함
+Hardware acceleration	하드웨어 가속
+Startup	시작
+On startup	시작 그룹
+Open a specific page	특정 페이지 열기
+Continue where you left off	중단한 위치에서 계속하기
+Open the New Tab page	새 탭 페이지 열기
+Default browser	기본 브라우저
+Make default	기본값으로 설정
+Window	창
+Windows	Windows
+Minimize	최소화
+Maximize	최대화
+Restore down	이전 크기로 복원
+Always on top	항상 위에 표시
+Split view	분할 보기
+Split right	오른쪽으로 분할
+Split down	아래로 분할
+Split left	왼쪽으로 분할
+Split up	위로 분할
+Single column	단일 열
+Two columns	2열
+Grid view	격자 보기
+List view	목록 보기
+Compact view	간략히 보기
+Table view	표 보기
+Board view	보드 보기
+Card view	카드 보기
+Details view	자세히 보기
+Small icons	작은 아이콘
+Medium icons	보통 아이콘
+Large icons	큰 아이콘
+Extra large icons	아주 큰 아이콘
+Show hidden files	숨김 파일 표시
+Show file extensions	파일 확장명 표시
+Properties	속성
+Quick access	빠른 실행
+Desktop	바탕 화면
+Pictures	사진
+Music	음악
+Videos	동영상
+This PC	내 PC
+Recycle Bin	휴지통
+Local Disk	로컬 디스크
+External drive	외장 드라이브
+Eject	꺼내기
+Format	포맷
+Compress	압축
+Extract	압축 풀기
+Extract all	모두 압축 풀기
+Extract here	여기에 압축 풀기
+Send to	보내기
+Create shortcut	바로 가기 만들기
+Run as administrator	관리자 권한으로 실행
+Open with	연결 프로그램
+Open file location	파일 위치 열기
+Copy as path	경로로 복사
+Pin to Start	시작 화면에 고정
+Pin to taskbar	작업 표시줄에 고정
+Task Manager	작업 관리자
+Control Panel	제어판
+Device Manager	장치 관리자
+System Information	시스템 정보
+Environment variables	환경 변수
+Command Prompt	명령 프롬프트
+Restart Explorer	탐색기 다시 시작
+End task	작업 끝내기
+# [2026-11-27 겹침 정리] Details	세부 정보
+Processes	프로세스
+Services	서비스
+Startup apps	시작 앱
+Users	사용자
+App history	앱 기록
+CPU	CPU
+Memory	메모리
+Disk	디스크
+GPU	GPU
+Ethernet	이더넷
+Wi-Fi	Wi-Fi
+Bluetooth	블루투스
+Airplane mode	비행기 모드
+Hotspot	핫스팟
+VPN	VPN
+Proxy	프록시
+Firewall	방화벽
+Antivirus	백신
+Windows Update	Windows 업데이트
+Recovery	복구
+Troubleshoot	문제 해결
+Diagnostics	진단
+About this PC	PC 정보
+Copy specs	사양 복사
+Rename this PC	이 PC 이름 바꾸기
+Date format	날짜 형식
+Time format	시간 형식
+Currency	통화
+Units	단위
+Metric	미터법
+Imperial	야드파운드법
+Auto-save	자동 저장
+Autosave	자동 저장
+Auto-update	자동 업데이트
+Auto-complete	자동 완성
+Autocomplete	자동 완성
+Suggestions	추천
+Spell check	맞춤법 검사
+Grammar	문법
+Formatting	서식
+Bold	굵게
+Italic	기울임꼴
+Underline	밑줄
+Strikethrough	취소선
+Highlight	강조 표시
+Text color	글자 색
+Background color	배경색
+Align left	왼쪽 맞춤
+Align center	가운데 맞춤
+Align right	오른쪽 맞춤
+Justify	양쪽 맞춤
+Bulleted list	글머리 기호 목록
+Numbered list	번호 매기기 목록
+Checklist	체크리스트
+Indent	들여쓰기
+Outdent	내어쓰기
+Increase indent	들여쓰기 늘리기
+Decrease indent	들여쓰기 줄이기
+Insert	삽입
+Insert link	링크 삽입
+Insert image	이미지 삽입
+Insert table	표 삽입
+Insert code	코드 삽입
+Code block	코드 블록
+Inline code	인라인 코드
+Quote	인용
+Blockquote	인용구
+Heading	제목
+Heading 1	제목 1
+Heading 2	제목 2
+Heading 3	제목 3
+Paragraph	본문
+Normal text	일반 텍스트
+Divider	구분선
+Page break	페이지 나누기
+Table of contents	목차
+Footnote	각주
+Header	머리글
+Footer	바닥글
+Margin	여백
+Margins	여백
+Orientation	방향
+Portrait	세로
+Landscape	가로
+Paper size	용지 크기
+Scale	배율
+Fit to page	페이지에 맞춤
+Actual size	실제 크기
+Page setup	페이지 설정
+Print preview	인쇄 미리 보기
+Export as PDF	PDF로 내보내기
+Download as PDF	PDF로 다운로드
+Save as PDF	PDF로 저장
+Export as CSV	CSV로 내보내기
+Export as JSON	JSON으로 내보내기
+Import from file	파일에서 가져오기
+Drag and drop	끌어서 놓기
+Drop files here	여기에 파일 놓기
+Click to upload	클릭하여 업로드
+Select files	파일 선택
+Upload file	파일 업로드
+Upload files	파일 업로드
+Uploading file	파일 업로드 중
+Upload complete	업로드 완료
+Upload failed	업로드 실패
+Download complete	다운로드 완료
+Download failed	다운로드 실패
+File too large	파일 크기가 너무 큽니다.
+Unsupported file type	지원하지 않는 파일 형식입니다.
+Invalid input	잘못된 입력입니다.
+Invalid format	잘못된 형식입니다.
+Invalid email	잘못된 이메일 주소입니다.
+Invalid password	비밀번호가 올바르지 않습니다.
+Incorrect password	비밀번호가 일치하지 않습니다.
+Password too short	비밀번호가 너무 짧습니다.
+Passwords do not match	비밀번호가 일치하지 않습니다.
+Required field	필수 입력 항목입니다.
+This field is required	이 항목은 필수입니다.
+Copied	복사됨
+Copied to clipboard	클립보드에 복사됨
+Saved successfully	저장되었습니다.
+Updated successfully	업데이트되었습니다.
+Deleted successfully	삭제되었습니다.
+Created successfully	생성되었습니다.
+Sent successfully	전송되었습니다.
+Operation completed	작업이 완료되었습니다.
+Operation failed	작업에 실패했습니다.
+Request timed out	요청 시간이 초과되었습니다.
+Server error	서버 오류가 발생했습니다.
+Network error	네트워크 오류가 발생했습니다.
+No internet connection	인터넷에 연결되어 있지 않습니다.
+Check your connection	인터넷 연결을 확인해 주세요.
+Rate limit exceeded	요청 한도를 초과했습니다.
+Too many requests	요청이 너무 많습니다.
+Session expired	세션이 만료되었습니다.
+Please sign in again	다시 로그인해 주세요.
+Welcome	환영합니다
+Welcome back	다시 오신 것을 환영합니다
+Hello	안녕하세요
+Good morning	좋은 아침입니다
+Good afternoon	좋은 오후입니다
+Good evening	좋은 저녁입니다
+Thank you	감사합니다
+Thanks	감사합니다
+Congratulations	축하합니다
+Tip	팁
+Pro tip	유용한 팁
+Note	참고
+Important	중요
+Caution	주의
+Danger	위험
+Danger zone	위험 영역
+Advanced options	고급 옵션
+More options	추가 옵션
+More actions	추가 작업
+Quick actions	빠른 작업
+Actions	작업
+Action	작업
+Results	결과
+Result	결과
+Total	합계
+Count	개수
+Average	평균
+Minimum	최소
+Maximum	최대
+Range	범위
+Start date	시작 날짜
+End date	종료 날짜
+Due date	마감일
+Duration	기간
+Progress	진행률
+Remaining	남음
+Elapsed	경과 시간
+Estimated time	예상 시간
+Speed	속도
+Quality	품질
+Low	낮음
+Medium	보통
+High	높음
+Ultra	최고
+Fast	빠름
+Balanced	균형
+Slow	느림
+Best	최상
+Standard	표준
+Basic	기본
+Simple	간단
+Compact	간결
+Detailed	상세
+Full	전체
+Partial	부분
+Exact	정확히
+Approximate	약
+Ascending	오름차순
+Descending	내림차순
+Newest first	최신순
+Oldest first	오래된순
+Recently used	최근 사용
+Most popular	인기순
+Trending	인기 급상승
+Featured	추천
+Top rated	평점 높은순
+Alphabetical	이름순
+Manual order	사용자 지정 순서
+Show preview	미리 보기 표시
+Hide preview	미리 보기 숨기기
+Enable notifications	알림 사용
+Disable notifications	알림 사용 안 함
+Desktop notifications	데스크톱 알림
+Email notifications	이메일 알림
+Push notifications	푸시 알림
+Sound effects	효과음
+Play sound	소리 재생
+Auto-play	자동 재생
+Loop	반복
+Shuffle	셔플
+Subtitles	자막
+Captions	자막
+Closed captions	자막
+Transcript	대본
+Chapters	챕터
+Playback speed	재생 속도
+Theater mode	영화관 모드
+Picture-in-picture	PIP 모드
+Miniplayer	미니플레이어
+Next video	다음 동영상
+Previous video	이전 동영상
+Watch later	나중에 볼 동영상
+Add to queue	대기열에 추가
+Add to playlist	재생목록에 추가
+Playlist	재생목록
+Playlists	재생목록
+Library	라이브러리
+Subscriptions	구독
+Channel	채널
+Channels	채널
+Live	실시간
+Live chat	실시간 채팅
+Top chat	인기 채팅
+Record	녹화
+Recording	녹화 중
+Stop recording	녹화 중지
+Screenshot	스크린샷
+Take screenshot	스크린샷 찍기
+Capture	캡처
+Capture screen	화면 캡처
+Capture region	영역 캡처
+Crop	자르기
+Rotate	회전
+Flip horizontal	좌우 반전
+Flip vertical	상하 반전
+Resize	크기 조절
+# [2026-11-27 겹침 정리] Scale	크기 조절
+Opacity	불투명도
+Transparency	투명도
+Blur	흐리게
+Shadow	그림자
+Border	테두리
+Radius	모서리 둥글기
+Padding	안쪽 여백
+Spacing	간격
+Width	너비
+Height	높이
+Position	위치
+Layer	레이어
+Layers	레이어
+Group	그룹
+Ungroup	그룹 해제
+Bring to front	맨 앞으로 가져오기
+Send to back	맨 뒤로 보내기
+Bring forward	앞으로 가져오기
+Send backward	뒤로 보내기
+Mask	마스크
+Fill	채우기
+Stroke	선
+Gradient	그라데이션
+Solid	단색
+Pattern	패턴
+Color picker	색상 선택기
+Eyedropper	스포이드
+Undo history	실행 취소 기록
+Export settings	설정 내보내기
+Import settings	설정 가져오기
+Reset settings	설정 초기화
+Sync settings	설정 동기화
+Check now	지금 확인
+Apply changes	변경 사항 적용
+Revert	되돌리기
+Revert changes	변경 사항 되돌리기
+Compare with	비교 대상
+Show diff	변경 비교 표시
+Inline diff	인라인 비교
+Side by side	나란히 보기
+Split editor	편집기 분할
+Close editor	편집기 닫기
+Save without formatting	서식 지정 없이 저장
+Reopen with encoding	인코딩으로 다시 열기
+Save with encoding	인코딩으로 저장
+Change language mode	언어 모드 변경
+Select interpreter	인터프리터 선택
+Select kernel	커널 선택
+Run cell	셀 실행
+Run all	모두 실행
+Run above	위 셀 실행
+Run below	아래 셀 실행
+Restart kernel	커널 다시 시작
+Interrupt	중단
+Clear outputs	출력 지우기
+Clear all outputs	모든 출력 지우기
+Toggle breakpoint	중단점 전환
+Disable breakpoint	중단점 사용 안 함
+Remove breakpoint	중단점 제거
+Edit breakpoint	중단점 편집
+Add conditional breakpoint	조건부 중단점 추가
+Add logpoint	로그포인트 추가
+Add to watch	조사식에 추가
+Evaluate in debug console	디버그 콘솔에서 평가
+Copy value	값 복사
+Copy as expression	식으로 복사
+Open link	링크 열기
+Follow link	링크 따라가기
+Open externally	외부에서 열기
+Reveal in sidebar	사이드바에서 표시
+Collapse folders	폴더 접기
+Refresh explorer	탐색기 새로 고침
+New file	새 파일
+New folder	새 폴더
+Find in folder	폴더에서 찾기
+Open in terminal	터미널에서 열기
+Configure tasks	작업 구성
+Run task	작업 실행
+Run build task	빌드 작업 실행
+Run test task	테스트 작업 실행
+Terminate task	작업 종료
+Show running tasks	실행 중인 작업 표시
+Manage extensions	확장 프로그램 관리
+Install from VSIX	VSIX에서 설치
+Disable all installed extensions	설치된 모든 확장 프로그램 사용 안 함
+Update all extensions	모든 확장 프로그램 업데이트
+Extension settings	확장 프로그램 설정
+Feature contributions	제공 기능
+Runtime status	런타임 상태
+Dependencies	종속성
+Changelog	변경 로그
+Trust workspace	작업 영역 신뢰
+Restricted mode	제한된 모드
+Manage workspace trust	작업 영역 신뢰 관리
+Yes, I trust the authors	예, 작성자를 신뢰합니다.
+No, I don't trust the authors	아니요, 신뢰하지 않습니다.
+Don't show again	다시 표시 안 함
+Do not show again	다시 표시 안 함
+Don't ask again	다시 묻지 않음
+Do not ask again	다시 묻지 않음
+Got it	알겠습니다
+I understand	이해했습니다
+Sounds good	좋아요
+Let's go	시작하기
+Take a tour	둘러보기
+Skip tour	둘러보기 건너뛰기
+Next step	다음 단계
+Previous step	이전 단계
+Step	단계
+Steps	단계
+Overview	개요
+Setup	설정
+Initial setup	초기 설정
+Configuration	구성
+Summary	요약
+Verification	확인
+Confirmation	확인
+Complete setup	설정 완료
+Exit	종료
+Quit	종료
+Close app	앱 종료
+Exit app	앱 종료
+Minimize to tray	트레이로 최소화
+Launch at startup	시작 시 자동 실행
+Run at startup	시작 시 자동 실행
+Start automatically	자동 시작
+Check for updates automatically	업데이트 자동 확인
+Send usage data	사용 데이터 보내기
+Telemetry	원격 분석
+Crash reports	충돌 보고서
+Diagnostic data	진단 데이터
+Debug mode	디버그 모드
+Developer mode	개발자 모드
+Safe mode	안전 모드
+Verbose logging	상세 로깅
+Open log folder	로그 폴더 열기
+View release notes	릴리스 노트 보기
+Check status	상태 확인
+System status	시스템 상태
+All systems operational	모든 시스템 정상 작동 중
+Maintenance	점검 중
+Scheduled maintenance	정기 점검
+Degraded performance	성능 저하
+Service unavailable	서비스를 사용할 수 없음
+Connection refused	연결이 거부되었습니다.
+Connection reset	연결이 재설정되었습니다.
+Host unreachable	호스트에 연결할 수 없습니다.
+DNS error	DNS 오류
+SSL error	SSL 인증서 오류
+Certificate error	인증서 오류
+Invalid certificate	유효하지 않은 인증서
+Proceed anyway	그래도 계속 진행
+Back to safety	안전한 페이지로 돌아가기
+More information	자세한 정보
+Show advanced	고급 표시
+Hide advanced	고급 숨기기
+Open folder	폴더 열기
+Save file	파일 저장
+Load file	파일 불러오기
+Select all	모두 선택
+Clear selection	선택 지우기
+Filter by name	이름으로 필터
+Filter by type	유형으로 필터
+Filter by date	날짜로 필터
+Filter by status	상태로 필터
+Clear filters	필터 지우기
+Reset filters	필터 초기화
+No filter applied	적용된 필터 없음
+Apply filter	필터 적용
+Active filters	적용된 필터
+Columns	열
+Show columns	열 표시
+Hide column	열 숨기기
+Pin column	열 고정
+Auto-size columns	열 너비 자동 맞춤
+Rows per page	페이지당 행 수
+Go to page	페이지로 이동
+First page	첫 페이지
+Last page	마지막 페이지
+Next page	다음 페이지
+Previous page	이전 페이지
+Load more	더 불러오기
+Show all items	모든 항목 표시
+End of list	목록의 끝
+Back to top	맨 위로
+Scroll to top	맨 위로 스크롤
+Scroll to bottom	맨 아래로 스크롤
+Jump to	이동
+Go to	이동
+Navigate	탐색
+Breadcrumb	이동 경로
+Menu	메뉴
+Main menu	주 메뉴
+Navigation	탐색
+Navigation bar	탐색 모음
+Footer	바닥글
+Header	머리글
+Banner	배너
+Modal	모달
+Dialog	대화상자
+Popup	팝업
+Tooltip	툴팁
+Notification	알림
+Alert	경고
+Toast	알림
+Badge	배지
+Chip	칩
+Tag	태그
+Avatar	아바타
+Icon	아이콘
+Logo	로고
+Thumbnail	썸네일
+Carousel	캐러셀
+Slider	슬라이더
+# [2026-11-27 겹침 정리] Switch	스위치
+Checkbox	체크박스
+Radio button	라디오 버튼
+Dropdown	드롭다운
+Combobox	콤보박스
+Text field	텍스트 입력란
+Input	입력
+Search bar	검색창
+Search box	검색창
+Button	버튼
+Primary button	기본 버튼
+Secondary button	보조 버튼
+Link button	링크 버튼
+Icon button	아이콘 버튼
+Tab	탭
+Tabs	탭
+Accordion	아코디언
+Drawer	서랍 메뉴
+Popover	팝오버
+Context menu	컨텍스트 메뉴
+Progress bar	진행률 표시줄
+Spinner	로딩 표시기
+Skeleton	스켈레톤
+Pagination	페이지 매김
+Stepper	단계 표시기
+Timeline	타임라인
+Tree view	트리 보기
+Table	표
+Grid	그리드
+Card	카드
+List	목록
+Form	양식
+Field	필드
+Required	필수
+# [2026-11-27 겹침 정리] Optional	선택
+Placeholder	자리 표시자
+Validation	유효성 검사
+Submit form	양식 제출
+Reset form	양식 초기화
+Cancel changes	변경 취소
+Discard draft	초안 버리기
+Save draft	초안 저장
+Edit item	항목 편집
+Delete item	항목 삭제
+Add item	항목 추가
+New item	새 항목
+View item	항목 보기
+Copy item	항목 복사
+Move item	항목 이동
+Share item	항목 공유
+Download item	항목 다운로드
+Archive item	항목 보관
+Restore item	항목 복원
+Print item	항목 인쇄
+Export item	항목 내보내기
+Import item	항목 가져오기
+Duplicate item	항목 복제
+Rename item	항목 이름 바꾸기
+Pin item	항목 고정
+Unpin item	항목 고정 해제
+Lock item	항목 잠금
+Unlock item	항목 잠금 해제
+Star item	별표 추가
+Unstar item	별표 제거
+Flag	표시
+Unflag	표시 해제
+Snooze	다시 알림
+Done	완료
+Archive	보관
+Delete forever	영구 삭제
+Report spam	스팸 신고
+Not spam	스팸 아님
+Block sender	보낸 사람 차단
+Unblock sender	보낸 사람 차단 해제
+Reply all	전체 답장
+# [2026-11-27 겹침 정리] Forward	전달
+Attach file	파일 첨부
+Insert emoji	이모지 삽입
+Schedule send	예약 전송
+Confidential mode	비밀 모드
+Signature	서명
+Subject	제목
+From	보낸 사람
+To	받는 사람
+Cc	참조
+Bcc	숨은 참조
+Date	날짜
+Sent	보냄
+Received	받음
+Drafts	임시보관함
+All mail	전체보관함
+# [2026-11-27 겹침 정리] Starred	별표편지함
+# [2026-11-27 겹침 정리] Important	중요편지함
+Scheduled	예약됨
+Outbox	보낼 편지함
+Search mail	메일 검색
+Compose	쓰기
+New message	새 메시지
+Direct messages	다이렉트 메시지
+Unread messages	읽지 않은 메시지
+Typing	입력 중
+Delivered	전송됨
+Seen	읽음
+Read	읽음
+Sent a photo	사진을 보냈습니다.
+Sent a file	파일을 보냈습니다.
+Voice call	음성 통화
+Video call	영상 통화
+Share screen	화면 공유
+Stop sharing	공유 중지
+Start call	통화 시작
+End call	통화 종료
+Join call	통화 참여
+Leave call	통화 나가기
+Participants	참가자
+Host	호스트
+Co-host	공동 호스트
+Waiting room	대기실
+Admit	수락
+Admit all	모두 수락
+Raise hand	손 들기
+Lower hand	손 내리기
+Reactions	반응
+Polls	설문조사
+Breakout rooms	소회의실
+Whiteboard	화이트보드
+Virtual background	가상 배경
+Blur background	배경 흐리게
+Noise suppression	소음 억제
+Echo cancellation	에코 제거
+Audio settings	오디오 설정
+Video settings	비디오 설정
+Test speaker	스피커 테스트
+Test microphone	마이크 테스트
+Input device	입력 장치
+Output device	출력 장치
+Default device	기본 장치
+System audio	시스템 오디오
+Share system audio	시스템 오디오 공유
+Full screen	전체 화면
+Gallery view	갤러리 보기
+Speaker view	발표자 보기
+Pin video	비디오 고정
+Spotlight	스포트라이트
+Chat with everyone	모두에게 채팅
+Send to everyone	모두에게 보내기
+Private message	비공개 메시지
+Save chat	채팅 저장
+Clear chat	채팅 지우기
+Copy message	메시지 복사
+Edit message	메시지 편집
+Delete message	메시지 삭제
+Pin message	메시지 고정
+Forward message	메시지 전달
+Quote message	메시지 인용
+React	반응 추가
+Thread	스레드
+Reply in thread	스레드에 답글
+View thread	스레드 보기
+Jump to message	메시지로 이동
+Mark unread	읽지 않음으로 표시
+Remind me	알림 설정
+Copy link to message	메시지 링크 복사
+Add reaction	반응 추가
+Mention	멘션
+Channel settings	채널 설정
+Create channel	채널 만들기
+Browse channels	채널 찾아보기
+Private channel	비공개 채널
+Public channel	공개 채널
+Direct message	다이렉트 메시지
+Group chat	그룹 채팅
+New group	새 그룹
+Leave group	그룹 나가기
+Group info	그룹 정보
+Shared media	공유 미디어
+Shared files	공유 파일
+Shared links	공유 링크
+Search in conversation	대화 내 검색
+Notification settings	알림 설정
+All messages	모든 메시지
+Only mentions	멘션만
+Nothing	알림 없음
+Custom notifications	맞춤 알림
+Override	재정의
+Inherit	상속
+Default settings	기본 설정
+Sync now	지금 동기화
+Backup now	지금 백업
+Restore backup	백업 복원
+Export data	데이터 내보내기
+Import data	데이터 가져오기
+Delete account	계정 삭제
+Deactivate account	계정 비활성화
+Download my data	내 데이터 다운로드
+Connected devices	연결된 기기
+Active sessions	활성 세션
+Sign out of all devices	모든 기기에서 로그아웃
+Log out everywhere	모든 기기에서 로그아웃
+Trusted devices	신뢰할 수 있는 기기
+Recovery codes	복구 코드
+Backup codes	백업 코드
+Authenticator app	인증 앱
+Security key	보안 키
+Passkey	패스키
+Passkeys	패스키
+Add passkey	패스키 추가
+Biometrics	생체 인증
+Fingerprint	지문
+Face recognition	얼굴 인식
+# [2026-11-27 겹침 정리] PIN	PIN
+Change PIN	PIN 변경
+Auto-lock	자동 잠금
+Lock now	지금 잠금
+Unlock vault	보관함 잠금 해제
+Master password	마스터 비밀번호
+Generate password	비밀번호 생성
+Copy password	비밀번호 복사
+Show password	비밀번호 표시
+Hide password	비밀번호 숨기기
+Copy username	사용자 이름 복사
+Weak	약함
+Fair	보통
+Strong	강함
+Very strong	매우 강함
+Compromised	유출됨
+Reused	재사용됨
+Expired	만료됨
+Active	활성
+Expiring soon	곧 만료됨
+Renew	갱신
+Renew now	지금 갱신
+Auto-renew	자동 갱신
+Turn off auto-renew	자동 갱신 끄기
+Billing history	결제 내역
+Billing cycle	결제 주기
+Monthly	월간
+Yearly	연간
+Annual	연간
+Per month	월별
+Per year	연별
+Save 20%	20% 할인
+# [2026-11-27 겹침 정리] Most popular	가장 인기
+Current plan	현재 요금제
+Choose plan	요금제 선택
+Select plan	요금제 선택
+Compare plans	요금제 비교
+Contact sales	영업팀 문의
+Enterprise	엔터프라이즈
+Business	비즈니스
+Personal	개인
+Student	학생
+Education	교육
+Nonprofit	비영리
+Open source	오픈 소스
+Community edition	커뮤니티 에디션
+Free tier	무료 등급
+Paid plan	유료 요금제
+Add payment method	결제 수단 추가
+Credit card	신용카드
+Debit card	체크카드
+Card number	카드 번호
+Expiration date	만료일
+Security code	보안 코드
+Billing address	청구지 주소
+Country	국가
+Postal code	우편번호
+Zip code	우편번호
+# [2026-11-27 겹침 정리] State	시/도
+City	도시
+Street address	도로명 주소
+Promo code	프로모션 코드
+Coupon code	쿠폰 코드
+Apply code	코드 적용
+Discount	할인
+Subtotal	소계
+Tax	세금
+Total due	총 결제 금액
+Pay now	지금 결제
+Place order	주문하기
+Checkout	결제
+Order summary	주문 요약
+Order history	주문 내역
+Track order	배송 조회
+Cancel order	주문 취소
+Refund	환불
+Request refund	환불 요청
+Receipt	영수증
+Download invoice	청구서 다운로드
+View receipt	영수증 보기
+In stock	재고 있음
+Out of stock	품절
+Pre-order	사전 예약
+Add to cart	장바구니에 담기
+Buy now	지금 구매
+Wishlist	위시리스트
+Add to wishlist	위시리스트에 추가
+Shopping cart	장바구니
+Proceed to checkout	결제 진행
+Continue shopping	쇼핑 계속하기
+Free shipping	무료 배송
+Delivery	배송
+Pickup	픽업
+Returns	반품
+Warranty	보증
+Customer reviews	고객 리뷰
+Write a review	리뷰 작성
+Verified purchase	구매 인증됨
+Helpful	도움이 됨
+Questions and answers	질문 및 답변
+Ask a question	질문하기
+Specifications	사양
+Features	기능
+Key features	주요 기능
+Highlights	주요 특징
+What's included	포함 내역
+System requirements	시스템 요구 사항
+Compatibility	호환성
+Minimum requirements	최소 사양
+Recommended requirements	권장 사양
+Supported platforms	지원 플랫폼
+Operating system	운영 체제
+Processor	프로세서
+Graphics	그래픽
+DirectX	DirectX
+Network	네트워크
+Additional notes	추가 참고 사항
+Download now	지금 다운로드
+Free download	무료 다운로드
+Direct download	직접 다운로드
+Mirror	미러
+Checksum	체크섬
+Verify checksum	체크섬 확인
+Installation	설치
+Installation guide	설치 안내
+Quick install	빠른 설치
+Custom install	사용자 지정 설치
+Choose destination	설치 경로 선택
+Destination folder	대상 폴더
+Create desktop shortcut	바탕 화면 바로 가기 만들기
+Add to PATH	PATH에 추가
+Launch after install	설치 후 실행
+Installation complete	설치 완료
+Uninstall complete	제거 완료
+Repair	복구
+Modify	수정
+Remove	제거
+License agreement	라이선스 동의
+I accept the agreement	동의합니다.
+I do not accept the agreement	동의하지 않습니다.
+Ready to install	설치 준비 완료
+Installing files	파일 설치 중
+Copying files	파일 복사 중
+Extracting files	파일 압축 해제 중
+Cleaning up	정리 중
+Rolling back	되돌리는 중
+Canceling	취소 중
+Cancelled	취소됨
+Canceled	취소됨
+Aborted	중단됨
+Skipped	건너뜀
+Ignored	무시됨
+Retrying	다시 시도 중
+Waiting	대기 중
+Queued	대기열에 추가됨
+Scheduled	예약됨
+Starting	시작 중
+Stopping	중지 중
+Restarting	다시 시작 중
+Shutting down	종료 중
+Initializing	초기화 중
+Finalizing	마무리 중
+Analyzing	분석 중
+Scanning	검사 중
+Indexing	인덱싱 중
+Compiling	컴파일 중
+Building	빌드 중
+Testing	테스트 중
+Deploying	배포 중
+Publishing	게시 중
+Exporting	내보내는 중
+Importing	가져오는 중
+Converting	변환 중
+Compressing	압축 중
+Extracting	압축 해제 중
+Encrypting	암호화 중
+Decrypting	복호화 중
+Signing	서명 중
+Connecting to server	서버에 연결 중
+Authenticating	인증 중
+Fetching data	데이터 가져오는 중
+Loading more	더 불러오는 중
+Refreshing	새로 고치는 중
+Searching	검색 중
+Filtering	필터링 중
+Sorting	정렬 중
+Calculating	계산 중
+Rendering	렌더링 중
+Generating	생성 중
+Thinking	생각 중
+Working	작업 중
+Ready	준비됨
+Idle	유휴
+Busy	사용 중
+Standby	대기
+Error occurred	오류 발생
+Warning	경고
+Notice	알림
+Announcement	공지사항
+Updates	업데이트
+News	뉴스
+Blog	블로그
+Events	이벤트
+Careers	채용
+Press	보도자료
+Partners	파트너
+Affiliates	제휴
+Legal	법적 고지
+Compliance	규정 준수
+Trust center	신뢰 센터
+Accessibility statement	접근성 정책
+Sitemap	사이트맵
+Status page	상태 페이지
+API status	API 상태
+Change log	변경 로그
+Roadmap	로드맵
+Feature requests	기능 요청
+Bug tracker	버그 추적기
+Discussions	토론
+Forum	포럼
+Discord	Discord
+Twitter	Twitter
+YouTube	YouTube
+GitHub	GitHub
+LinkedIn	LinkedIn
+Instagram	Instagram
+Facebook	Facebook
+Dark theme	다크 테마
+Light theme	라이트 테마
+Auto theme	자동 테마
+Follow system	시스템 설정 따르기
+Compact mode	컴팩트 모드
+Comfortable	보통 간격
+Spacious	넓은 간격
+Density	밀도
+Zoom level	확대 비율
+Reset to defaults	기본값으로 재설정
+Factory reset	공장 초기화
+Clear all data	모든 데이터 지우기
+Manage storage	저장 공간 관리
+Cache size	캐시 크기
+Free up space	공간 확보
+Offline files	오프라인 파일
+Available offline	오프라인에서 사용 가능
+Make available offline	오프라인에서 사용 가능하도록 설정
+Sync paused	동기화 일시 중지됨
+Resume syncing	동기화 재개
+Pause syncing	동기화 일시 중지
+View sync issues	동기화 문제 보기
+All files up to date	모든 파일이 최신 상태입니다.
+Conflict detected	충돌이 감지되었습니다.
+Version history	버전 기록
+Restore this version	이 버전 복원
+Compare versions	버전 비교
+Download this version	이 버전 다운로드
+Current version	현재 버전
+Previous version	이전 버전
+Latest version	최신 버전
+Older versions	이전 버전
+New version available	새 버전이 있습니다.
+Update ready	업데이트 준비 완료
+Restart to update	업데이트하려면 다시 시작
+Release channel	릴리스 채널
+Stable	안정 버전
+Insiders	인사이더
+Nightly	나이틀리
+Canary	카나리
+Preview build	미리 보기 빌드
+Early access	얼리 액세스
+Opt in	참여
+Opt out	참여 해제
+Join beta	베타 참여
+Leave beta	베타 나가기
+Experimental features	실험적 기능
+Labs	실험실
+Enable all	모두 사용
+Disable all	모두 사용 안 함
+Restore all	모두 복원
+Expand sidebar	사이드바 펼치기
+Collapse sidebar	사이드바 접기
+Toggle sidebar	사이드바 전환
+Toggle panel	패널 전환
+Toggle terminal	터미널 전환
+Focus mode	집중 모드
+Zen mode	젠 모드
+Distraction free	방해 금지 모드
+Reading mode	읽기 모드
+Reader view	읽기 모드
+Print view	인쇄 보기
+Edit mode	편집 모드
+View mode	보기 모드
+Comment mode	댓글 모드
+Suggesting	제안 모드
+Viewing	보기 전용
+Editing	편집 중
+Presentation mode	프레젠테이션 모드
+Slideshow	슬라이드쇼
+Start presentation	프레젠테이션 시작
+End presentation	프레젠테이션 종료
+Speaker notes	발표자 노트
+Laser pointer	레이저 포인터
+Highlighter	형광펜
+Pen	펜
+Eraser	지우개
+Clear canvas	캔버스 지우기
+Undo stroke	획 실행 취소
+Sticky note	스티커 메모
+Text box	텍스트 상자
+Shape	도형
+Arrow	화살표
+Line	선
+Rectangle	사각형
+Circle	원
+Connector	연결선
+Frame	프레임
+Section	섹션
+Component	컴포넌트
+Components	컴포넌트
+Assets	에셋
+Styles	스타일
+Variables	변수
+Prototype	프로토타입
+Design	디자인
+Inspect	검사
+Export	내보내기
+Constraints	제약 조건
+Auto layout	자동 레이아웃
+Effects	효과
+Drop shadow	그림자
+Inner shadow	안쪽 그림자
+Layer blur	레이어 흐림
+Background blur	배경 흐림
+Blend mode	혼합 모드
+Normal	일반
+Multiply	곱하기
+# [2026-11-27 겹침 정리] Screen	스크린
+Overlay	오버레이
+Darken	어둡게
+Lighten	밝게
+Corner radius	모서리 반경
+Stroke weight	선 두께
+Inside	안쪽
+Center	가운데
+Outside	바깥쪽
+Dashed	파선
+Dotted	점선
+# [2026-11-27 겹침 정리] Solid	실선
+Horizontal	가로
+Vertical	세로
+Gap	간격
+Alignment	맞춤
+Distribution	분포
+Clip content	콘텐츠 자르기
+Scroll behavior	스크롤 동작
+Fixed	고정
+Sticky	고정(Sticky)
+Overflow	오버플로
+Hidden	숨김
+Visible	표시
+Scroll	스크롤
+Wrap	줄바꿈
+No wrap	줄바꿈 안 함
+Truncate	말줄임
+Ellipsis	말줄임표
+Absolute	절대
+Relative	상대
+Static	정적
+Dynamic	동적
+Responsive	반응형
+Desktop view	데스크톱 보기
+Tablet view	태블릿 보기
+Mobile view	모바일 보기
+Orientation	방향
+Refresh preview	미리 보기 새로 고침
+Open in browser	브라우저에서 열기
+Copy HTML	HTML 복사
+Copy CSS	CSS 복사
+Copy SVG	SVG 복사
+Copy JSON	JSON 복사
+Copy Markdown	Markdown 복사
+Copy plain text	일반 텍스트 복사
+Import JSON	JSON 가져오기
+Export JSON	JSON 내보내기
+Beautify	보기 좋게 정리
+Minify	압축
+Validate JSON	JSON 유효성 검사
+Pretty print	보기 좋게 정렬
+Raw	원본
+Parsed	파싱됨
+Headers	헤더
+Body	본문
+Parameters	매개변수
+Parameter	매개변수
+Symbol	기호
+Typical value	대표값
+Query params	쿼리 매개변수
+Authorization	인증
+Cookies	쿠키
+Response	응답
+Request	요청
+Send request	요청 보내기
+Cancel request	요청 취소
+Status code	상태 코드
+Response time	응답 시간
+Response size	응답 크기
+Environment	환경
+Global variables	전역 변수
+Collection	컬렉션
+Collections	컬렉션
+Workspace settings	작업 영역 설정
+Project settings	프로젝트 설정
+Repository settings	저장소 설정
+General settings	일반 설정
+User settings	사용자 설정
+Default profile	기본 프로필
+Open settings JSON	설정(JSON) 열기
+Open keyboard shortcuts	바로 가기 키 열기
+Reset keybinding	키 바인딩 초기화
+Change keybinding	키 바인딩 변경
+Remove keybinding	키 바인딩 제거
+Record keys	키 입력 기록
+When expression	조건식
+Source	원본
+User	사용자
+System	시스템
+Default	기본값
+Workspace	작업 영역
+Folder	폴더
+Remote	원격
+Extension	확장 프로그램
+Built-in	기본 제공
+Third-party	타사
+Verified	인증됨
+Unverified	미인증
+Official	공식
+Popular	인기
+Recently updated	최근 업데이트
+Most downloaded	최다 다운로드
+Highest rated	최고 평점
+Rating	평점
+Reviews	리뷰
+Downloads	다운로드
+Version	버전
+Published	게시됨
+Last released	최근 릴리스
+Publisher	게시자
+Homepage	홈페이지
+Source code	소스 코드
+Bug reports	버그 보고서
+More info	추가 정보
+Show more info	자세한 정보 보기
+Collapse all	모두 접기
+Expand all	모두 펼치기
+Select theme	테마 선택
+Install theme	테마 설치
+Set color theme	색 테마 설정
+Set file icon theme	파일 아이콘 테마 설정
+Manage accounts	계정 관리
+Turn on Settings Sync	설정 동기화 켜기
+Turn off Settings Sync	설정 동기화 끄기
+Profiles	프로필
+Create profile	프로필 만들기
+Switch profile	프로필 전환
+Export profile	프로필 내보내기
+Import profile	프로필 가져오기
+Delete profile	프로필 삭제
+Open walkthrough	안내 열기
+Welcome page	시작 페이지
+Show welcome page on startup	시작 시 시작 페이지 표시
+New empty file	새 빈 파일
+Open workspace from file	파일에서 작업 영역 열기
+Add folder to workspace	작업 영역에 폴더 추가
+Save workspace as	다른 이름으로 작업 영역 저장
+Close folder	폴더 닫기
+Close workspace	작업 영역 닫기
+Revert file	파일 되돌리기
+Auto Save	자동 저장
+Share	공유
+Export	내보내기
+Print	인쇄
+Exit	종료
+# v6.0.4 번역기가 자주 틀리게 옮기던 짧은 이름표
+Waiting for approval	승인 대기 중
+Waiting for response	응답 대기 중
+Waiting for review	검토 대기 중
+Waiting for network	네트워크 대기 중
+Waiting for connection	연결 대기 중
+Waiting for payment	결제 대기 중
+Waiting for host	호스트 대기 중
+Waiting for input	입력 대기 중
+Waiting for other players	다른 플레이어 대기 중
+Search messages	메시지 검색
+Search images	이미지 검색
+Search settings	설정 검색
+Search people	사람 검색
+Set as default	기본값으로 설정
+Set as wallpaper	배경 화면으로 설정
+Back to home	홈으로 돌아가기
+Follow us	팔로우하기
+New arrivals	신상품
+Recently viewed	최근 본 항목
+Recommended for you	맞춤 추천
+Read next	다음에 읽을 글
+Keep editing	계속 편집
+No, keep it	아니요, 유지
+Almost there	거의 다 됐습니다
+All set	준비 완료
+Press any key	아무 키나 누르세요
+Last name	성
+First name	이름
+Apply coupon	쿠폰 적용
+Return policy	반품 정책
+Upgrade plan	요금제 업그레이드
+Choose a plan	요금제 선택
+Select a language	언어 선택
+Most helpful	가장 도움이 됨
+Price: low to high	낮은 가격순
+Price: high to low	높은 가격순
+Sort by relevance	관련도순 정렬
+Sort by newest	최신순 정렬
+Sort by name	이름순 정렬
+Update profile	프로필 업데이트
+Fit to window	창에 맞춤
+Rotate left	왼쪽으로 회전
+Rotate right	오른쪽으로 회전
+Crop image	이미지 자르기
+Undo changes	변경 사항 되돌리기
+Updates are available	업데이트가 있습니다.
+Data usage	데이터 사용량
+Storage usage	저장 공간 사용량
+Running low on storage	저장 공간 부족
+Never allow	허용 안 함
+Don't allow	허용 안 함
+Ask every time	매번 물어보기
+Join meeting	회의 참여
+Leave meeting	회의 나가기
+Mute microphone	마이크 음소거
+Missed call	부재중 전화
+Last seen today	오늘 마지막 접속
+Bullet list	글머리 기호 목록
+Line spacing	줄 간격
+Word count	단어 수
+About us	회사 소개
+Chat with us	채팅으로 문의
+Talk to sales	영업팀에 문의
+Request a demo	데모 신청
+Book a demo	데모 예약
+Schedule a call	통화 예약
+Start a call	통화 시작
+Open issues	열린 이슈
+Closed issues	닫힌 이슈
+Created by you	내가 만든 항목
+Review requested	리뷰 요청됨
+Changes requested	변경 요청됨
+Approved	승인됨
+Merged	병합됨
+Used by	사용하는 곳
+Blame	줄별 이력
+Up next	다음 순서
+Autoplay	자동 재생
+Limited time offer	기간 한정 혜택
+Deal of the day	오늘의 특가
+Today's deals	오늘의 특가
+Sold by	판매자
+Ships from	발송지
+Ships worldwide	전 세계 배송
+Ships internationally	해외 배송 가능
+Exports	내보내기
+Export started	내보내기 시작
+Export complete	내보내기 완료
+Export completed	내보내기 완료
+Export finished	내보내기 완료
+Export failed	내보내기 실패
+Export canceled	내보내기 취소됨
+Export successful	내보내기 완료
+Export quality	내보내기 품질
+Import successful	가져오기 완료
+Address bar	주소 표시줄
+Bill to	청구 대상
+Bills	청구서
+Balance due	미납 잔액
+Current balance	현재 잔액
+Available balance	사용 가능 잔액
+Account balance	계좌 잔액
+Refunded	환불됨
+Press and hold	길게 누르기
+Turn in	제출
+Turned in	제출함
+Spring sale	봄 세일
+Summer sale	여름 세일
+Clearance sale	재고 정리 세일
+Customers also bought	다른 고객이 함께 구매한 상품
+Frequently bought together	함께 자주 구매하는 상품
+Overdue	기한 지남
+Unassigned	담당자 없음
+Delivered today	오늘 배송 완료
+Due tomorrow	내일 마감
+Topics	주제
+Albums	앨범
+Artists	아티스트
+Genre	장르
+People	사람
+Movies	영화
+Labels	레이블
+Lyrics	가사
+Color	색상
+Material	재료
+Beauty	뷰티
+Accessories	액세서리
+Playground	플레이그라운드
+Declined	거절됨
+Rejected	거부됨
+Saturation	채도
+Contrast	대비
+Flip	뒤집기
+Spectate	관전
+Difficulty	난이도
+Easy	쉬움
+Cell	셀
+Formula	수식
+Go	Go
+One way	편도
+Round trip	왕복
+Passengers	승객
+Layover	경유
+Nonstop	직항
+Boarding	탑승
+On time	정시
+Mute conversation	대화 음소거
+Unmute conversation	대화 음소거 해제
+Unmute microphone	마이크 음소거 해제
+Archive chat	채팅 보관
+Archive conversation	대화 보관
+Leave server	서버 나가기
+Leave channel	채널 나가기
+Join server	서버 참여
+Join channel	채널 참여
+Start recording	녹화 시작
+Print page	페이지 인쇄
+Record video	동영상 녹화
+Play video	동영상 재생
+Pause video	동영상 일시 중지
+Watch video	동영상 보기
+Skip tutorial	튜토리얼 건너뛰기
+I agree	동의합니다
+Maybe later	나중에
+Not right now	지금은 안 함
+Ask me later	나중에 다시 묻기
+Do it later	나중에 하기
+Don't show this again	다시 표시 안 함
+Show me how	방법 보기
+Read the docs	문서 읽기
+View docs	문서 보기
+View source	소스 보기
+View plans	요금제 보기
+Add a comment	댓글 추가
+Leave a comment	댓글 남기기
+Write a comment	댓글 쓰기
+Leave a review	리뷰 남기기
+# v6.0.4 도면·문서의 표제
+Plan view	평면도
+Top view	평면도
+Front view	정면도
+Side view	측면도
+Rear view	배면도
+Front elevation	정면도
+Side elevation	측면도
+Rear elevation	배면도
+Typical section	표준 단면도
+Typical cross section	표준 단면도
+Longitudinal section	종단면도
+Longitudinal profile	종단면도
+General arrangement	일반 배치도
+General notes	일반 사항
+Site plan	현장 배치도
+Key plan	위치도
+Location map	위치도
+Location plan	위치도
+Foundation plan	기초 평면도
+Layout plan	배치도
+Reinforcement details	철근 상세도
+Rebar schedule	철근표
+Bar bending schedule	철근 가공표
+Not to scale	축척 없음
+Drawing title	도면명
+The disk is full	디스크가 가득 찼습니다.
+The battery is low	배터리가 부족합니다.
+Out of paper	용지 없음
+Export history	내보내기 기록
+Merge commit	병합 커밋
+Import history	가져오기 기록
+Printer out of paper	프린터 용지 없음
+Out of memory	메모리 부족
+Out of disk space	디스크 공간 부족
+Storage almost full	저장 공간이 거의 찼습니다.
+Rev	개정
+Drawing list	도면 목록
+Revision	개정
+Checked by	검토자
+Reviewed by	검토자
+Approved by	승인자
+Designed by	설계자
+Drawn by	작성자
+Prepared by	작성자
+Issued for construction	시공용 발행
+Issued for tender	입찰용 발행
+Issued for bid	입찰용 발행
+Issued for review	검토용 발행
+Issued for approval	승인용 발행
+Issued for information	참고용 발행
+For construction	시공용
+Not for construction	시공용 아님
+For reference only	참고용
+For information only	참고용
+Legend	범례
+Elevation	표고
+Bill of materials	자재명세서
+Sea side	해측
+Seaward side	해측
+Land side	육측
+Landward side	육측
+Harbor side	항내측
+Harbour side	항내측
+Existing structure	기존 구조물
+Proposed structure	계획 구조물
+Sand filling	모래 채움
+N.T.S.	축척 없음
+To be removed	제거 대상
+To be demolished	철거 대상
+To be determined	추후 결정
+To be confirmed	추후 확정
+To be announced	추후 공지
+To be continued	다음에 계속
+Preliminary	예비
+Preliminary design	기본설계
+Basic design	기본설계
+Detailed design	실시설계
+Conceptual design	개념설계
+Elevation gain	누적 상승 고도
+Vessel	선박
+Crane	크레인
+Harbor	항만
+Harbour	항만
+Cargo	화물
+Ferry	여객선
+Anchor	앵커
+Canal	운하
+Tunnel	터널
+Slope	경사
+Ramp	경사로
+Stairs	계단
+Gravel	자갈
+Mortar	모르타르
+Grout	그라우트
+Fence	울타리
+Urgent	긴급
+Timer	타이머
+Lobby	로비
+Do not scale drawing	도면에서 치수를 재지 말 것
+Do not scale from drawing	도면에서 치수를 재지 말 것
+Contractor to verify all dimensions on site	시공자는 현장에서 모든 치수를 확인할 것
+Existing seabed level	기존 해저면
+Factor of safety against sliding	활동 안전율
+Factor of safety against overturning	전도 안전율
+Safety factor against sliding	활동 안전율
+Safety factor against overturning	전도 안전율
+Unless otherwise noted	별도 표기가 없는 한
+All dimensions are in millimeters	모든 치수의 단위는 mm
+All dimensions are in millimetres	모든 치수의 단위는 mm
+Datum level	기준면
+Existing ground level	원지반고
+Finished ground level	계획지반고
+Top of caisson	케이슨 상단
+Backfill material	뒤채움재
+Construction sequence	시공 순서
+Remarks	비고
+Surcharge	할증료
+Edited	수정됨
+Same	같음
+Good	좋음
+Very good	매우 좋음
+Poor	나쁨
+# v6.0.4 자주 보이는 화면 글 (번역기가 뜻을 틀리게 옮기던 것)
+Copying	복사 중
+Signing in	로그인 중
+Signing out	로그아웃 중
+Logging in	로그인 중
+Logging out	로그아웃 중
+Sending	보내는 중
+Sending message	메시지 보내는 중
+Applying changes	변경 사항 적용 중
+Saving changes	변경 사항 저장 중
+Loading preview	미리보기 불러오는 중
+Checking for updates	업데이트 확인 중
+Looking for updates	업데이트 확인 중
+Downloading update	업데이트 다운로드 중
+Downloading updates	업데이트 다운로드 중
+Installing update	업데이트 설치 중
+Installing updates	업데이트 설치 중
+Preparing download	다운로드 준비 중
+Preparing to install	설치 준비 중
+Waiting for server	서버 대기 중
+Searching for devices	기기 찾는 중
+Scanning for devices	기기 찾는 중
+Scanning for viruses	바이러스 검사 중
+Processing payment	결제 처리 중
+Creating account	계정 만드는 중
+Creating your account	계정 만드는 중
+Setting up	설정 중
+Setting things up	설정하는 중
+Getting things ready	준비하는 중
+Working on it	처리 중
+Finishing up	마무리하는 중
+Almost done	거의 다 됐습니다
+Just a moment	잠시만 기다려 주세요
+One moment	잠시만 기다려 주세요
+One moment please	잠시만 기다려 주세요
+One moment, please	잠시만 기다려 주세요
+Hang tight	잠시만 기다려 주세요
+Restart required	다시 시작 필요
+Remind me tomorrow	내일 알림
+No thanks	괜찮습니다
+No, thanks	괜찮습니다
+Oops! Something went wrong	문제가 발생했습니다.
+Oops, something went wrong	문제가 발생했습니다.
+You're offline	오프라인 상태입니다.
+You are offline	오프라인 상태입니다.
+Back online	다시 연결됨
+Nothing here yet	아직 아무것도 없습니다.
+No items to show	표시할 항목 없음
+Nothing to see here	표시할 내용이 없습니다.
+Are you sure you want to delete this?	정말 삭제하시겠습니까?
+This can't be undone	되돌릴 수 없습니다.
+This cannot be undone	되돌릴 수 없습니다.
+Leave without saving?	저장하지 않고 나가시겠습니까?
+Leave page	페이지 나가기
+Leave this page?	페이지에서 나가시겠습니까?
+Leave site?	사이트에서 나가시겠습니까?
+Leave team	팀 나가기
+Do this for all items	모든 항목에 적용
+Do this for all current items	현재 항목 모두에 적용
+Do not show this message again	이 메시지 다시 표시 안 함
+Don't show this message again	이 메시지 다시 표시 안 함
+Remember my choice	내 선택 기억
+Verify it's you	본인 확인
+Verification required	인증 필요
+Two-step verification	2단계 인증
+2-step verification	2단계 인증
+Trust this device	이 기기 신뢰
+Trust this browser	이 브라우저 신뢰
+Sign in required	로그인 필요
+New here?	처음이신가요?
+Create one	새로 만들기
+Join now	지금 가입
+Get it now	지금 받기
+Try it free	무료로 사용해 보기
+Try for free	무료로 사용해 보기
+Try it now	지금 사용해 보기
+Free forever	평생 무료
+Billed annually	연간 결제
+Billed yearly	연간 결제
+Billed monthly	월간 결제
+Your plan	내 요금제
+Change plan	요금제 변경
+Report abuse	악용 신고
+Was this helpful?	도움이 되었나요?
+Did this solve your problem?	문제가 해결되었나요?
+Still need help?	도움이 더 필요하신가요?
+Tell us more	자세히 알려 주세요
+Share your thoughts	의견을 들려주세요
+View changelog	변경 내역 보기
+More settings	설정 더 보기
+Clear search	검색어 지우기
+Filter by	필터 기준
+Most relevant	관련도순
+Most recent	최신순
+Date added	추가한 날짜
+Last opened	마지막으로 연 시간
+Last seen	마지막 접속
+Last active	마지막 활동
+Online now	접속 중
+Invisible	보이지 않음
+I accept	동의합니다
+Continue as guest	게스트로 계속
+Continue watching	이어서 보기
+Continue reading	이어서 읽기
+Cookie preferences	쿠키 설정
+Added to cart	장바구니에 담김
+Add to bag	장바구니에 담기
+Added to bag	장바구니에 담김
+Buy it now	바로 구매
+Low stock	재고 부족
+Sold out	품절
+Notify me	알림 받기
+Notify me when available	입고되면 알림 받기
+Estimated delivery	배송 예정
+Track package	배송 조회
+Track your order	배송 조회
+Return or replace	반품 또는 교환
+Order placed	주문 완료
+Name on card	카드에 적힌 이름
+Full name	성명
+Prefer not to say	밝히고 싶지 않음
+No file chosen	선택된 파일 없음
+No file selected	선택된 파일 없음
+Drag and drop files here	여기에 파일을 끌어다 놓으세요
+Drag & drop files here	여기에 파일을 끌어다 놓으세요
+Drag and drop a file here	여기에 파일을 끌어다 놓으세요
+Link copied	링크 복사됨
+Share link	링크 공유
+Share with	공유 대상
+Shared with you	나와 공유됨
+Only you	나만
+Invitation sent	초대를 보냈습니다
+Pending invitation	대기 중인 초대
+Pending invitations	대기 중인 초대
+End meeting	회의 종료
+Join a meeting	회의 참여
+You're muted	음소거 상태입니다
+Mute all	모두 음소거
+Recording started	녹화 시작됨
+Move to	다음으로 이동
+Label as	라벨 지정
+Message sent	메시지를 보냈습니다
+Load more comments	댓글 더 보기
+Liked	좋아요 표시함
+Suggested for you	맞춤 추천
+For you	추천
+People you may know	알 수도 있는 사람
+Trending now	지금 인기
+Picture in picture	PIP 모드
+Recently played	최근 재생한 항목
+Recently added	최근 추가한 항목
+Recently closed	최근에 닫은 항목
+Recently deleted	최근 삭제한 항목
+Jump back in	이어서 하기
+Pick up where you left off	중단한 곳부터 이어서 하기
+Did you mean	이것을 찾으셨나요?
+Showing results for	다음 검색어에 대한 결과
+Search instead for	다음 검색어로 대신 검색
+Related searches	관련 검색어
+People also ask	관련 질문
+Whole word	단어 단위로
+Skip to content	본문으로 건너뛰기
+Skip to main content	본문으로 건너뛰기
+Skip for now	지금은 건너뛰기
+Fit to width	너비에 맞춤
+Or sign out	또는 로그아웃
+Or call us	또는 전화 문의
+Or pay later	또는 나중에 결제
+Save to	저장 위치
+Save path	저장 경로
+Save location	저장 위치
+Install location	설치 위치
+Installation location	설치 위치
+Repost	재게시
+Choose from library	보관함에서 선택
+About me	내 소개
+About this app	앱 정보
+About this page	이 페이지 정보
+Job title	직함
+Member since	가입일
+Switch accounts	계정 전환
+Third-party apps	타사 앱
+App permissions	앱 권한
+Usage limits	사용 한도
+Limit reached	한도 도달
+You've reached your limit	한도에 도달했습니다
+You've reached the limit	한도에 도달했습니다
+Upgrade your plan	요금제 업그레이드
+Go premium	프리미엄으로 업그레이드
+Go Pro	Pro로 업그레이드
+Renews automatically	자동 갱신
+Payment failed	결제 실패
+Payment successful	결제 완료
+Payment pending	결제 대기 중
+Payment declined	결제 거부됨
+Unpaid	미결제
+Recipients	받는 사람
+Clear formatting	서식 지우기
+Resolved	해결됨
+Move left	왼쪽으로 이동
+Move right	오른쪽으로 이동
+Empty Recycle Bin	휴지통 비우기
+Size on disk	디스크 할당 크기
+Accessed	액세스한 날짜
+Unpin from taskbar	작업 표시줄에서 제거
+Give access to	액세스 권한 부여 대상
+Scan with Microsoft Defender	Microsoft Defender로 검사
+Show more options	추가 옵션 표시
+Power saver	절전 모드
+Power mode	전원 모드
+Best performance	최고 성능
+Night light	야간 모드
+Focus assist	집중 지원
+Quiet hours	방해 금지 시간
+Nearby sharing	근거리 공유
+Duplicate these displays	디스플레이 복제
+Extend these displays	디스플레이 확장
+Test speakers	스피커 테스트
+Pair new device	새 기기 페어링
+Forget this network	이 네트워크 저장 안 함
+Metered connection	데이터 통신 연결
+Connected, secured	연결됨, 보안
+Can't reach this page	페이지에 연결할 수 없음
+This site can't be reached	사이트에 연결할 수 없음
+Your connection is not private	연결이 비공개로 설정되어 있지 않습니다
+Hard reload	강력 새로고침
+Page unresponsive	페이지가 응답하지 않음
+Force quit	강제 종료
+Force stop	강제 종료
+Program not responding	프로그램이 응답하지 않음
+Startup impact	시작 시 영향
+Background processes	백그라운드 프로세스
+Running apps	실행 중인 앱
+Assigned to	담당자
+Reported by	보고자
+Created by	만든 사람
+Created at	만든 시간
+Updated at	업데이트한 시간
+In testing	테스트 중
+Ready for review	검토 준비 완료
+Needs review	검토 필요
+Good first issue	처음 하기 좋은 이슈
+Help wanted	도움 요청
+Steps to reproduce	재현 방법
+Expected behavior	예상 동작
+Actual behavior	실제 동작
+View raw	원본 보기
+Commit changes	변경 사항 커밋
+Files changed	변경된 파일
+Lines of code	코드 줄 수
+Re-run all jobs	모든 작업 다시 실행
+Build passing	빌드 통과
+Deployed	배포됨
+Revoke key	키 폐기
+Bad request	잘못된 요청
+Timed out	시간 초과
+Under maintenance	점검 중
+Maintenance mode	점검 모드
+We'll be back soon	곧 돌아오겠습니다
+Partial outage	일부 장애
+Major outage	심각한 장애
+Investigating	조사 중
+Closed	닫힘
+Locked	잠김
+Unlocked	잠금 해제됨
+Outdated	오래된 버전
+Passed	통과
+Allowed	허용됨
+Denied	거부됨
+Successful	성공
+Major	주요
+Minor	경미
+Moderate	보통
+Trivial	사소함
+Healthy	정상
+Unhealthy	비정상
+Degraded	성능 저하
+Upcoming	예정
+Ongoing	진행 중
+Ended	종료됨
+Started	시작됨
+Finished	완료됨
+On hold	보류 중
+Shipped	발송됨
+In transit	배송 중
+Out for delivery	배달 중
+Sold	판매됨
+Reserved	예약됨
+Occupied	사용 중
+Vacant	비어 있음
+Open now	영업 중
+Plugged in	전원 연결됨
+Right	오른쪽
+Top	위쪽
+Bottom	아래쪽
+Best match	관련도순
+Permission	권한
+Stock	재고
+Low to high	낮은 순
+High to low	높은 순
+Country/Region	국가/지역
+State/Province	시/도
+Ratings	평점
+Solved	해결됨
+Unsolved	미해결
+Abstract	초록
+Citation	인용
+Citations	인용
+Discussion	토론
+Correction	정정
+Question	질문
+Questions	질문
+Answer	답변
+Answers	답변
+Feature request	기능 요청
+Bug report	버그 신고
+Sponsored	광고
+Spoiler	스포일러
+Poll	투표
+Moved	이동됨
+# v6.0.4 달력·표의 줄임말 (번역기가 "Sun"을 태양, "Mar"를 화성처럼 옮기던 것)
+Sun	일
+Mon	월
+Tue	화
+Wed	수
+Thu	목
+Fri	금
+Sat	토
+Min	최소
+Max	최대
+Sum	합계
+Avg	평균
+Jan	1월
+Feb	2월
+Mar	3월
+Apr	4월
+Jun	6월
+Jul	7월
+Aug	8월
+Sep	9월
+Oct	10월
+Nov	11월
+Dec	12월
+Generate caption	캡션 생성
+Generate captions	캡션 생성
+Reservation booked	예약됨
+Sun Mon Tue Wed Thu Fri Sat	일 월 화 수 목 금 토
+Mon Tue Wed Thu Fri Sat Sun	월 화 수 목 금 토 일
+Mon Tue Wed Thu Fri	월 화 수 목 금
+Sat & Sun	토·일
+Sat and Sun	토·일
+Closed Sun	일요일 휴무
+Closed Sat	토요일 휴무
+Closed Mon	월요일 휴무
+Closed Sat & Sun	토·일 휴무
+Min / Max	최소 / 최대
+Min/Max	최소/최대
